@@ -28,7 +28,7 @@ export default async function Accounts({searchParams}:{searchParams:Promise<Reco
       <div className="adm-list">{[...agencies].sort((a,b)=>(a.status==='pending'?-1:0)-(b.status==='pending'?-1:0)).map(a=>{const u=byId.get(a.userId);const nJobs=jobs.filter(j=>j.ownerId===a.userId).length;return <article key={a.userId} className={'adm-item'+(a.status==='pending'?' is-new':'')}>
         <div className="adm-item-main"><h3>{a.logo&&<img src={a.logo} alt="" className="adm-row-thumb"/>}{a.name} <Pill s={a.status==='approved'?'active':a.status==='pending'?'new':'inactive'}/></h3>
           <p><Contact phone={a.phone} email={a.email}/></p>
-          <p className="adm-meta">Account: {u?.name} ({u?.email}{u?.emailVerified?', confirmed':', not confirmed'}) · {anyCity(a.city)?.name||'no city'} · {a.cities.length} cities · {a.services.length} services · {nJobs} jobs · joined {fmtDay(a.createdAt)}{a.regNo?` · Reg. ${a.regNo}`:''}</p>
+          <p className="adm-meta">{a.listed&&!u?'Listed by estaff.pk, not claimed (no account)':<>Account: {u?.name} ({u?.email}{u?.emailVerified?', confirmed':', not confirmed'})</>} · {anyCity(a.city)?.name||'no city'} · {a.cities.length} cities · {a.services.length} services · {nJobs} jobs · joined {fmtDay(a.createdAt)}{a.regNo?` · Reg. ${a.regNo}`:''}</p>
           {a.about?<p className="adm-quote">{a.about}</p>:<p className="adm-muted">Profile not completed yet.</p>}
           {a.status==='approved'&&<a className="adm-btn small" href={'/agencies/'+a.slug} target="_blank">View listing</a>}
         </div>

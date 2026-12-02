@@ -13,7 +13,8 @@ export type User={id:string;role:Role;email:string;name:string;phone:string;pass
   // Job seeker profile
   city:string;jobType:string;experience:string;skills:string;about:string;cvFile:string|null;cvName:string|null;alerts:Alerts;
 };
-export type Agency={userId:string;slug:string;name:string;logo:string;about:string;services:string[];cities:string[];phone:string;whatsapp:string;email:string;address:string;city:string;regNo:string;founded:string;status:'pending'|'approved'|'suspended';createdAt:string;updatedAt:string};
+export type Agency={userId:string;slug:string;name:string;logo:string;about:string;services:string[];cities:string[];phone:string;whatsapp:string;email:string;address:string;city:string;regNo:string;founded:string;status:'pending'|'approved'|'suspended';createdAt:string;updatedAt:string;listed?:boolean};
+// listed: added to the directory by estaff.pk from public information; the agency has not claimed it yet.
 type Token={token:string;userId:string;kind:'verify'|'reset';expires:number};
 
 // ---------- small file store (shared queue keeps writes in order) ----------
@@ -43,6 +44,7 @@ export async function createUser(role:Role,email:string,name:string,phone:string
 
 // ---------- agencies ----------
 export async function listAgencies(status?:Agency['status']){const rows=await read<Agency>('agencies.json');return (status?rows.filter(a=>a.status===status):rows).sort((a,b)=>a.name.localeCompare(b.name));}
+export async function deleteListing(userId:string){await update<Agency>('agencies.json',rows=>rows.filter(r=>!(r.userId===userId&&r.listed)));}
 export async function getAgencyByUser(userId:string){return (await read<Agency>('agencies.json')).find(a=>a.userId===userId)||null;}
 export async function getAgencyBySlug(slug:string){return (await read<Agency>('agencies.json')).find(a=>a.slug===slug)||null;}
 export async function saveAgency(a:Agency){await update<Agency>('agencies.json',rows=>{const i=rows.findIndex(r=>r.userId===a.userId);if(i>=0)rows[i]=a;else rows.push(a);return rows;});return a;}

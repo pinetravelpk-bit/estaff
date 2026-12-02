@@ -1,7 +1,7 @@
 import {revalidatePath} from 'next/cache';
 import {denyIfNotAdmin,backTo} from '../../../../lib/admin-guard';
 import {deleteAgencyReviews} from '../../../../lib/reviews';
-import {getUser,saveUser,deleteUser,getAgencyByUser,saveAgency} from '../../../../lib/users';
+import {getUser,saveUser,deleteUser,getAgencyByUser,saveAgency,deleteListing} from '../../../../lib/users';
 import {listJobs,saveJob,now} from '../../../../lib/store';
 import {revalidateJob} from '../../../../lib/revalidate';
 import {sendAgencyApproved} from '../../../../lib/notify';
@@ -12,7 +12,16 @@ export const dynamic='force-dynamic';
 export async function POST(req:Request){
   const deny=await denyIfNotAdmin();if(deny)return deny;
   const f=await req.formData();const id=String(f.get('id')||'');const action=String(f.get('_action')||'');
-  const u=await getUser(id);if(!u)return backTo(f,'/admin/accounts');
+  const u=await getUser(id);
+  if(!u){
+    // Directory listing added by estaff.pk, with no agency account behind it.
+    const l=await getAgencyByUser(id);if(!l?.listed)return backTo(f,'/admin/accounts');
+    const refresh=()=>{revalidatePath('/agencies');revalidatePath('/agencies/'+l.slug);revalidatePath('/sitemap.xml');void pingIndexNow(['/agencies','/agencies/'+l.slug]);};
+    if(action==='approve'){await saveAgency({...l,status:'approved',updatedAt:now()});refresh();return backTo(f,'/admin/accounts','msg=approved');}
+    if(action==='suspend'){await saveAgency({...l,status:'suspended',updatedAt:now()});refresh();return backTo(f,'/admin/accounts','msg=suspended');}
+    if(action==='delete'){await deleteAgencyReviews(id);await deleteListing(id);refresh();return backTo(f,'/admin/accounts','msg=deleted');}
+    return backTo(f,'/admin/accounts');
+  }
   const ag=u.role==='agency'?await getAgencyByUser(id):null;
   const refreshAgency=()=>{revalidatePath('/agencies');if(ag)revalidatePath('/agencies/'+ag.slug);revalidatePath('/sitemap.xml');void pingIndexNow(['/agencies',...(ag?['/agencies/'+ag.slug]:[])]);};
   // An agency's jobs only stay open while the agency is approved.

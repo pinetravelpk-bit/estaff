@@ -364,3 +364,4 @@ ul.check-list:not(:has(svg)) li::before{content:"";flex:0 0 9px;height:9px;margi
 @media (prefers-reduced-motion:reduce){.call-float,.call-float svg{animation:none}}
 @media (max-width:900px){.call-float{bottom:calc(84px + env(safe-area-inset-bottom));right:14px;padding:11px 16px 11px 13px;font-size:14px}}
 html.sheet-open .call-float{opacity:0;pointer-events:none}
+.agency-claim{margin-top:14px;font-size:14px;color:var(--muted)}

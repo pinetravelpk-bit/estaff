@@ -24,9 +24,9 @@ export default async function AgencyPage({params}:{params:Promise<{slug:string}>
   const jobs=(await listJobs()).filter(j=>j.ownerId===a.userId);
   const reviews=await listReviews({status:'approved',agencyId:a.userId});const rs=summary(reviews);
   const cities=a.cities.map(c=>anyCity(c)).filter(Boolean);
-  const schema={'@context':'https://schema.org','@type':'EmploymentAgency','@id':absolute('/agencies/'+a.slug+'#agency'),name:a.name,url:absolute('/agencies/'+a.slug),description:a.about.slice(0,500),telephone:a.phone,email:a.email,...(a.logo?{logo:absolute(a.logo),image:absolute(a.logo)}:{}),...(a.founded?{foundingDate:a.founded}:{}),...(a.address||a.city?{address:{'@type':'PostalAddress',...(a.address?{streetAddress:a.address}:{}),...(a.city?{addressLocality:anyCity(a.city)?.name}:{}),addressCountry:'PK'}}:{}),areaServed:cities.map(c=>({'@type':'City',name:c!.name})),knowsAbout:a.services.map(svcName),...reviewSchemaParts(reviews)};
+  const schema={'@context':'https://schema.org','@type':'EmploymentAgency','@id':absolute('/agencies/'+a.slug+'#agency'),name:a.name,url:absolute('/agencies/'+a.slug),description:a.about.slice(0,500),...(a.phone?{telephone:a.phone}:{}),...(a.email?{email:a.email}:{}),...(a.logo?{logo:absolute(a.logo),image:absolute(a.logo)}:{}),...(a.founded?{foundingDate:a.founded}:{}),...(a.address||a.city?{address:{'@type':'PostalAddress',...(a.address?{streetAddress:a.address}:{}),...(a.city?{addressLocality:anyCity(a.city)?.name}:{}),addressCountry:'PK'}}:{}),areaServed:cities.map(c=>({'@type':'City',name:c!.name})),knowsAbout:a.services.map(svcName),...reviewSchemaParts(reviews)};
   return <><Header/><main>
-    <section className="page-hero agency-hero"><div className="container"><div className="agency-hero-row">{a.logo?<img src={a.logo} alt={a.name+' logo'} className="agency-logo-lg"/>:<span className="agency-ph lg"><Building2 size={34}/></span>}<div><span className="eyebrow">Staffing & recruitment agency</span><h1>{a.name}</h1><p className="agency-badge"><BadgeCheck size={17}/> Reviewed by estaff.pk{rs.count>0&&<> · <Stars value={rs.average}/> {rs.average.toFixed(1)} ({rs.count})</>}{a.city&&<> · <MapPin size={15}/> {anyCity(a.city)?.name}</>}</p></div></div></div></section>
+    <section className="page-hero agency-hero"><div className="container"><div className="agency-hero-row">{a.logo?<img src={a.logo} alt={a.name+' logo'} className="agency-logo-lg"/>:<span className="agency-ph lg"><Building2 size={34}/></span>}<div><span className="eyebrow">Staffing & recruitment agency</span><h1>{a.name}</h1><p className="agency-badge">{a.listed?<><Building2 size={17}/> Listed by estaff.pk · details not yet verified</>:<><BadgeCheck size={17}/> Reviewed by estaff.pk</>}{rs.count>0&&<> · <Stars value={rs.average}/> {rs.average.toFixed(1)} ({rs.count})</>}{a.city&&<> · <MapPin size={15}/> {anyCity(a.city)?.name}</>}</p></div></div></div></section>
     <section className="container page-content">
       <Breadcrumbs items={[{name:'Home',path:'/'},{name:'Agency directory',path:'/agencies'},{name:a.name,path:'/agencies/'+a.slug}]}/>
       <div className="job-layout">
@@ -39,6 +39,8 @@ export default async function AgencyPage({params}:{params:Promise<{slug:string}>
           <h2 style={{marginTop:36}} id="reviews">Reviews of {a.name}</h2>
           {reviews.length?<><ReviewSummary rows={reviews}/><ReviewList rows={reviews}/></>:<p>No reviews yet. Worked with {a.name}? Share your experience below.</p>}
           <details className="review-write"><summary className="btn">Write a review of {a.name}</summary><ReviewForm agency={a.slug} agencyName={a.name}/></details>
+          {a.services.includes('overseas-recruitment')&&<p className="coverage-note"><strong>Going abroad for work?</strong> In Pakistan, overseas recruitment needs an Overseas Employment Promoter (OEP) licence from the Bureau of Emigration &amp; Overseas Employment. Ask the agency for its licence number and check it with the Bureau before you pay any fee or hand over your passport.</p>}
+          {a.listed&&<p className="coverage-note">This profile was added by estaff.pk from publicly available information. The details above are the agency’s own description and have not been checked by estaff.pk.</p>}
           <p className="coverage-note">Listing on estaff.pk is not an endorsement. Confirm fees, screening and terms in writing with the agency directly. Job seekers should never pay a fee to apply.</p>
         </article>
         <aside className="apply-panel"><h2>Contact {a.name}</h2>
@@ -51,6 +53,8 @@ export default async function AgencyPage({params}:{params:Promise<{slug:string}>
             {a.regNo&&<li><FileBadge size={17}/><span>Reg./licence: {a.regNo}</span></li>}
           </ul>
           {a.phone&&<a className="btn glow" href={'tel:'+a.phone.replace(/[^0-9+]/g,'')}>Call now</a>}
+          {!a.phone&&!a.whatsapp&&!a.email&&!a.address&&<p>{a.name} has not added contact details on estaff.pk yet.</p>}
+          {a.listed&&<p className="agency-claim">Is this your agency? <a className="qa-link" href="/contact">Claim or update this listing</a>, or ask us to remove it.</p>}
         </aside>
       </div>
     </section>

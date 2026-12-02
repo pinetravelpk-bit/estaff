@@ -9,7 +9,7 @@ import {cityServices} from '../lib/service-city';
 
 const day=(iso:string)=>new Date(iso).toLocaleDateString('en-PK',{dateStyle:'medium',timeZone:'Asia/Karachi'});
 const wa=(p:string)=>{const d=p.replace(/[^0-9]/g,'');return 'https://wa.me/'+(d.startsWith('0')?'92'+d.slice(1):d);};
-export const AGENCY_SERVICES:[string,string][]=[['domestic-staff','Domestic staff'],...cityServices.map(s=>[s.slug,s.name] as [string,string])];
+export const AGENCY_SERVICES:[string,string][]=[['domestic-staff','Domestic staff'],...cityServices.map(s=>[s.slug,s.name] as [string,string]),['overseas-recruitment','Overseas recruitment'],['recruitment-process-outsourcing','Recruitment process outsourcing'],['employer-of-record','Employer of Record (EOR)']];
 
 export function AgencyStatus({a}:{a:Agency}){
   if(a.status==='approved')return <p className="acc-flash"><CheckCircle2 size={17}/> Your agency is approved and listed in the <a href={'/agencies/'+a.slug}>agency directory</a>. You can post jobs.</p>;
