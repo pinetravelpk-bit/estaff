@@ -37,7 +37,7 @@ export const coreGuidesB:Record<string,LongForm>={
 
 '/agencies':{
   title:'Choosing and working with a staffing agency',
-  answer:'This directory lists staffing, recruitment and domestic staff agencies reviewed by estaff.pk. To choose one, check which roles and cities it covers, how it screens candidates, what it charges employers and whether replacement terms are written down. Legitimate agencies never charge job seekers a fee.',
+  answer:'This directory lists staffing, recruitment, overseas employment and domestic staff agencies in Rawalpindi, Islamabad and across Pakistan. Agencies with their own account are reviewed by estaff.pk; profiles marked “Listed by estaff.pk” come from public business information. To choose one, check which roles and cities it covers, how it screens candidates, what it charges employers and whether replacement terms are written down. Legitimate agencies never charge job seekers a fee.',
   sections:[
     {h:'How agencies are reviewed',p:['Every agency account is checked by the estaff.pk team before it appears in the directory. We look at the information provided, contact details and services described. A listing is not an endorsement or a guarantee; always confirm fees, screening and terms in writing with the agency directly.']},
     {h:'Questions to ask an agency',p:[],list:['Which roles and cities do you place most often?','How do you find and check candidates?','What is your fee, and when is it paid?','What happens if the person leaves early?','Do you charge candidates anything?','Can you give references from recent clients?']},

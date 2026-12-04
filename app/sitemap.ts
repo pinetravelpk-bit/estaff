@@ -20,7 +20,7 @@ const CONTENT_UPDATED='2026-11-02';
 export default async function sitemap():Promise<MetadataRoute.Sitemap>{
   const openJobs=await listJobs();const articles=await allArticles();const agencies=await listAgencies('approved');
   const paths=[
-    '/','/about','/how-it-works','/glossary','/contact','/services','/areas','/resources','/faqs','/site-map','/jobs','/jobs/apply','/hire','/blog','/agencies','/reviews','/post-a-job',...agencies.map(a=>'/agencies/'+a.slug),
+    '/','/about','/how-it-works','/glossary','/contact','/services','/areas','/resources','/faqs','/site-map','/jobs','/jobs/apply','/hire','/blog','/agencies',...[...new Set(agencies.map(a=>a.city).filter(Boolean))].filter(c=>agencies.filter(a=>a.city===c).length>=2).map(c=>'/agencies/in/'+c),'/reviews','/post-a-job',...agencies.map(a=>'/agencies/'+a.slug),
     ...openJobs.map(j=>'/jobs/'+j.id),
     ...indexablePoolJobs().map(j=>'/jobs/'+j.id),
     '/industries',...industries.map(i=>'/industries/'+i.slug),

@@ -13,7 +13,7 @@ export type User={id:string;role:Role;email:string;name:string;phone:string;pass
   // Job seeker profile
   city:string;jobType:string;experience:string;skills:string;about:string;cvFile:string|null;cvName:string|null;alerts:Alerts;
 };
-export type Agency={userId:string;slug:string;name:string;logo:string;about:string;services:string[];cities:string[];phone:string;whatsapp:string;email:string;address:string;city:string;regNo:string;founded:string;status:'pending'|'approved'|'suspended';createdAt:string;updatedAt:string;listed?:boolean};
+export type Agency={userId:string;slug:string;name:string;logo:string;about:string;services:string[];cities:string[];phone:string;whatsapp:string;email:string;address:string;city:string;regNo:string;founded:string;status:'pending'|'approved'|'suspended';createdAt:string;updatedAt:string;listed?:boolean;area?:string;lat?:number;lng?:number;mapsUrl?:string};
 // listed: added to the directory by estaff.pk from public information; the agency has not claimed it yet.
 type Token={token:string;userId:string;kind:'verify'|'reset';expires:number};
 
