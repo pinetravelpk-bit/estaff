@@ -1,9 +1,9 @@
 import Link from 'next/link';
 import AdminClient from './admin-client';
-import {LayoutDashboard,Briefcase,Users,Building2,FileText,Inbox,Newspaper,Image as ImageIcon,PanelsTopLeft,SearchCheck,ExternalLink,LogOut,UserSearch,Mail,Star} from 'lucide-react';
+import {ChartNoAxesColumn,LayoutDashboard,Briefcase,Users,Building2,FileText,Inbox,Newspaper,Image as ImageIcon,PanelsTopLeft,SearchCheck,ExternalLink,LogOut,UserSearch,Mail,Star} from 'lucide-react';
 
 export const NAV=[
-  {group:'Overview',items:[{href:'/admin',label:'Dashboard',icon:LayoutDashboard}]},
+  {group:'Overview',items:[{href:'/admin',label:'Dashboard',icon:LayoutDashboard},{href:'/admin/keywords',label:'Keywords & visitors',icon:ChartNoAxesColumn}]},
   {group:'Employers',items:[{href:'/admin/enquiries',label:'Staff requests',icon:Inbox,badge:'enquiries'},{href:'/admin/employers',label:'Employers',icon:Building2}]},
   {group:'Job seekers',items:[{href:'/admin/jobs',label:'Jobs',icon:Briefcase},{href:'/admin/applications',label:'Applications',icon:FileText,badge:'applications'},{href:'/admin/candidates',label:'Candidates',icon:UserSearch}]},
   {group:'Trust',items:[{href:'/admin/reviews',label:'Reviews',icon:Star,badge:'reviews'}]},

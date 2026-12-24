@@ -1,3 +1,4 @@
+import {recordResult} from '../../../lib/visits';
 import {NextResponse} from 'next/server';
 import {rateLimited,clientIp} from '../../../lib/auth';
 import {saveJob,newId,now,upsertEmployerFromEnquiry} from '../../../lib/store';
@@ -30,6 +31,7 @@ export async function POST(req:Request){
   if(job.validThrough<today.toISOString().slice(0,10))return bad('The closing date is in the past.');
   await saveJob(job);
   await upsertEmployerFromEnquiry({id:job.id,name,company,email,phone,role:job.title,city:job.city,area:job.area,schedule:'',budget:job.salaryMax?String(job.salaryMax):'',start:'',details:'Posted a job on the website: '+job.title,status:'new',createdAt:now()});
+  await recordResult(req,'job-post',job.id);
   await notifyNewEmployerJob(job);
   return NextResponse.json({ok:true,id:newId()});
 }

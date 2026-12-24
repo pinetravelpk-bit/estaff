@@ -1,4 +1,5 @@
-import {NextResponse} from 'next/server';
+import {NextResponse,after} from 'next/server';
+import {refreshGsc} from '../../../../lib/gsc';
 import {revalidatePath} from 'next/cache';
 import {listJobs,saveJob} from '../../../../lib/store';
 import {revalidateJob} from '../../../../lib/revalidate';
@@ -28,5 +29,6 @@ export async function GET(req:Request){
     await pingIndexNow([...paths].filter(p=>p!=='/sitemap.xml'));
     listings=due.length;
   }
+  after(()=>refreshGsc()); // twice a day at most; does nothing until Search Console is connected
   return NextResponse.json({ok:true,jobs,listings});
 }

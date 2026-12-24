@@ -8,6 +8,7 @@ import {preload} from 'react-dom';
 import {siteOrigin,pageMetadata,organisationSchema,websiteSchema} from '../lib/seo';
 import {StructuredData,BusinessDetails} from '../components/seo';
 import {getSettings,publicSettings} from '../lib/settings';
+import VisitTracker from '../components/visit-tracker';
 import {SiteSettingsProvider,WhatsAppButton} from '../components/site-settings';
 import AppShell from '../components/app-shell';
 import './app-shell.css';
@@ -34,6 +35,7 @@ export default function RootLayout({children}:{children:React.ReactNode}){
     <div className="container site-only"><BusinessDetails/></div>
     <WhatsAppButton/>
     <AppShell/>
+    <VisitTracker/>
     <StructuredData data={[organisationSchema(),websiteSchema()]}/>
   </SiteSettingsProvider></body></html>;
 }

@@ -1,6 +1,6 @@
 /* estaff.pk admin dashboard */
 body:has(.adm),body:has(.adm-plain){background:#f3f6f5}
-body:has(.adm) .site-only,body:has(.adm-plain) .site-only,body:has(.adm) .wa-float,body:has(.adm-plain) .wa-float,body:has(.adm) .scroll-progress{display:none}
+body:has(.adm) .site-only,body:has(.adm-plain) .site-only,body:has(.adm) .wa-float,body:has(.adm-plain) .wa-float,body:has(.adm) .call-float,body:has(.adm-plain) .call-float,body:has(.adm) .scroll-progress{display:none}
 .adm{--a-ink:#0f2730;--a-muted:#62757a;--a-line:#e3eae7;--a-green:#007f65;--a-bg:#f3f6f5;display:grid;grid-template-columns:260px minmax(0,1fr);min-height:100vh;font-size:15px;color:var(--a-ink)}
 .adm a{color:inherit}
 .adm-side{position:sticky;top:0;height:100vh;overflow:auto;background:linear-gradient(180deg,#0b2a30 0%,#0d3a3a 55%,#10314f 100%);color:#c9dcd6;display:flex;flex-direction:column;padding:20px 14px}
@@ -189,3 +189,18 @@ body:has(.adm) .site-only,body:has(.adm-plain) .site-only,body:has(.adm) .wa-flo
 .adm-fieldset{border:1px solid var(--a-line);border-radius:12px;padding:10px 14px;margin:12px 0}.adm-fieldset legend{font-weight:700;padding:0 6px}.adm-checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px 14px}
 .adm-stats{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}.adm-stats span{background:#f4f8f6;border:1px solid var(--a-line);border-radius:10px;padding:8px 12px;font-size:14px}.adm-stats b{font-size:18px;margin-right:4px}.adm-stats small{display:block;color:#5b6d68}
 .adm-hiring-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:8px 18px}.adm-hiring-row{display:grid;grid-template-columns:minmax(0,1.4fr) 1fr 1fr;gap:6px;align-items:center}.adm-hiring-row input[inputmode]{padding:6px 8px;font-size:14px}
+/* Keywords & visitors */
+.kw-kpis{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.adm-kpi strong.kw-word{font-size:22px;line-height:1.6}
+.kw-platforms a{text-transform:none}
+.kw-table small{display:block;color:var(--a-muted);font-size:12px;margin-top:3px}.kw-table small.kw-exact{color:#067647;font-weight:700}
+.kw-time{white-space:nowrap}.kw-more{color:var(--a-muted);font-size:13px}
+.kw-page{max-width:260px;overflow-wrap:anywhere}.kw-page a{color:var(--a-green);font-weight:600}
+.kw-spot{display:inline-block;padding:4px 10px;border-radius:999px;font-weight:700;font-size:13px;white-space:nowrap}
+.kw-spot.top{background:#d1fadf;color:#05603a}.kw-spot.good{background:#ecfdf3;color:#067647}.kw-spot.mid{background:#fffaeb;color:#93370d}.kw-spot.low{background:#f2f4f7;color:#475467}
+.kw-up{color:#067647;font-weight:700}.kw-down{color:#b42318;font-weight:700}
+.kw-results{display:flex;flex-direction:column;gap:4px;align-items:flex-start}.kw-results>*{background:#ecfdf3;color:#067647;font-weight:700;font-size:12px;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.kw-pager{display:flex;gap:12px;align-items:center;justify-content:center;padding-top:14px;font-size:14px;color:var(--a-muted)}
+.kw-steps{display:grid;gap:12px;padding-left:20px;margin:18px 0 0;line-height:1.6;max-width:760px}.kw-steps a,.kw-credit a{color:var(--a-green);font-weight:700}.kw-steps form{margin-top:8px}
+.kw-connect p{margin:0 0 12px;overflow-wrap:anywhere}.kw-credit{font-size:13px}
+/* The public site header is sticky with its own background; admin headings are not. */
+.adm header{position:static;background:none;box-shadow:none;border:0;backdrop-filter:none}

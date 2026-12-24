@@ -3,6 +3,7 @@ import {upsertCandidateFromApplication,addApplication,getJob,isJobOpen,newId,now
 import {rateLimited,clientIp} from '../../../lib/auth';
 import {currentUser} from '../../../lib/users';
 import {listApplications} from '../../../lib/store';
+import {recordResult} from '../../../lib/visits';
 import {notifyNewApplication} from '../../../lib/notify';
 import {getPoolJob} from '../../../lib/pool';
 
@@ -27,6 +28,7 @@ export async function POST(req:Request){
   if(jobId&&seeker&&(await listApplications()).some(a=>a.userId===seeker.id&&a.jobId===jobId))return NextResponse.json({ok:false,error:'You have already applied for this job. You can follow its status in your account.'},{status:409});
   const app=await addApplication({id:newId('app-'),jobId,jobTitle,name,phone,email:email||seeker?.email||'',city:clean(f.get('city'),60),role:clean(f.get('role'),80),experience:clean(f.get('experience'),40),message:clean(f.get('message'),2000),cvFile,cvName,status:'new',shareConsent:true,createdAt:now(),...(seeker?{userId:seeker.id}:{})});
   await upsertCandidateFromApplication(app);
+  await recordResult(req,'application',app.id);
   await notifyNewApplication(app);
   return NextResponse.json({ok:true,account:Boolean(seeker)});
 }
