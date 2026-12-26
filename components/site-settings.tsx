@@ -1,11 +1,11 @@
 'use client';
 import {createContext,useContext} from 'react';
 import type {PublicSettings} from '../lib/settings';
+export {waHref} from '../lib/wa';
 
 const Ctx=createContext<PublicSettings|null>(null);
 export function SiteSettingsProvider({value,children}:{value:PublicSettings;children:React.ReactNode}){return <Ctx.Provider value={value}>{children}</Ctx.Provider>;}
 export const useSiteSettings=()=>useContext(Ctx);
-export const waHref=(n:string)=>{const d=n.replace(/[^0-9]/g,'');return d?'https://wa.me/'+(d.startsWith('0')?'92'+d.slice(1):d):'';};
 
 // Floating "Call now" button, shown when a phone number is set and the floating button is on.
 export function WhatsAppButton(){

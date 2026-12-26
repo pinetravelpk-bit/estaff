@@ -365,3 +365,11 @@ ul.check-list:not(:has(svg)) li::before{content:"";flex:0 0 9px;height:9px;margi
 @media (max-width:900px){.call-float{bottom:calc(84px + env(safe-area-inset-bottom));right:14px;padding:11px 16px 11px 13px;font-size:14px}}
 html.sheet-open .call-float{opacity:0;pointer-events:none}
 .agency-claim{margin-top:14px;font-size:14px;color:var(--muted)}
+/* Key facts at the top of city pages */
+.city-facts-box{margin:22px 0 34px;padding:24px 26px;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 10px 30px rgba(9,43,67,.05)}
+.city-facts-box h2{font-size:22px;margin:0 0 12px}
+.city-facts-box table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.55}
+.city-facts-box th{background:none;width:190px;text-align:left;vertical-align:top;padding:10px 16px 10px 0;color:var(--ink);font-weight:700}
+.city-facts-box td{padding:10px 0;color:var(--muted)}.city-facts-box tr+tr>*{border-top:1px solid var(--line)}.city-facts-box td a{color:var(--green)}
+.city-facts-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+@media(max-width:600px){.city-facts-box{padding:18px}.city-facts-box tr,.city-facts-box th,.city-facts-box td{display:block;width:100%}.city-facts-box th{padding:10px 0 0}.city-facts-box td{padding:2px 0 10px}.city-facts-box tr+tr>td{border-top:0}}

@@ -10,6 +10,13 @@ export const pick=<T,>(seed:string,list:T[])=>list[hash(seed)%list.length];
 const lc=(s:string)=>s.charAt(0).toLowerCase()+s.slice(1);
 const cap=(s:string)=>s.charAt(0).toUpperCase()+s.slice(1);
 
+export const listOf=(a:string[],n=5)=>{const x=a.slice(0,n);return x.length<2?x.join(''):x.slice(0,-1).join(', ')+' and '+x[x.length-1];};
+// "Model Town Sialkot" → "Model Town" when the city is already named in the sentence.
+export const shortArea=(area:string,city:string)=>area.endsWith(' '+city)&&area.length>city.length+1?area.slice(0,-city.length-1):area;
+
+// Phone line and salary ranges come from settings (server only), so pages pass them in.
+export type LiveFacts={contact:string;pay:(role:string)=>string};
+
 export type RoleInfo={slug:string;one:string;person:string;article:string;agency:string;variants:string[];roman:string[];docs:string;outdoor:boolean;care:boolean;kitchen:boolean;child:boolean;duties:string[];hours:string;choose:string;cost:string};
 export const roleInfo:Record<string,RoleInfo>={
   'cooks-chefs':{slug:'cooks-chefs',one:'cook',person:'home cook',article:'a',agency:'Cook agency',variants:['home cook service','family cook','chef placement','private chef service','live-in cook','part-time cook','full-time cook'],roman:['bawarchi','khansama','ghar ka cook'],docs:'CNIC, references from previous households or restaurants, and a medical fitness note if the family asks for one',outdoor:false,care:false,kitchen:true,child:false,duties:['breakfast, lunch and dinner for an agreed number of people','menu planning and a weekly grocery list','kitchen cleaning, food storage and hygiene','extra cooking for guests by prior agreement'],hours:'Fix the start time around breakfast and the finish time after dinner clean-up, with a rest break between lunch and the evening meal.',choose:'Ask candidates to cook two or three dishes your family eats every week, and judge hygiene, taste and timing the same way for each person.',cost:'a cook’s salary depends on cuisine range, family size, live-in or live-out arrangement and whether shopping and baking are included'},
@@ -40,7 +47,7 @@ export const cityRolePath=(c:City,role:string)=>`/areas/${c.slug}/${role}`;
 export const cityAreaPath=(c:City,area:string)=>`/areas/${c.slug}/${slugify(area)}`;
 
 // ---------- City hub ----------
-export function cityHubContent(c:City){
+export function cityHubContent(c:City,live:LiveFacts){
   const p=provinces[c.province].name;const cl=climateText[c.climate];
   const s=c.slug;
   const intro=pick(s+'i',[
@@ -48,15 +55,19 @@ export function cityHubContent(c:City){
     `${c.local} For families in ${c.name}, that means a household brief should reflect local routines, not a generic checklist.`,
     `Families in ${c.name}, ${p}, plan household help around ${c.economy}. ${c.local}`,
   ]);
-  const answer=`estaff.pk helps families in ${c.name} arrange domestic staff such as cooks, drivers, maids, nannies, elderly care attendants, home nurses, gardeners and caretakers, and helps local businesses with recruitment, HR outsourcing and payroll. Share the role, your area of ${c.name}, working hours and salary budget to start a brief.`;
+  const areas=c.areas.map(a=>shortArea(a,c.name));
+  const answer=`estaff.pk is a domestic staff agency serving ${c.name}, ${p}. It provides housemaids, cooks, drivers, nannies, elderly care attendants, home nurses, gardeners and watchmen for homes in ${listOf(areas,5)}, on a live-in, full-time or part-time basis. CNIC and references are checked, and every placement includes a 6-month free replacement. ${live.contact}.`;
   const context=[
     `${c.name} has ${cl.label}. ${cl.general}`,
     `Many workers in ${c.name} speak ${c.languages}. Agree early which language daily instructions will be given in, especially for cooks, nannies and care staff.`,
     pick(s+'e',[`The local economy is built on ${c.economy}, so working hours for staff often follow the family’s business or office day.`,`With an economy shaped by ${c.economy}, many households need help that fits around long or irregular working days.`,`Because ${c.economy} keep many residents busy, dependable help at home makes a real difference.`]),
   ];
   const faqs:[string,string][]=[
+    [`Which agency provides domestic staff in ${c.name}?`,`estaff.pk provides maids, cooks, drivers, nannies, care attendants, home nurses, gardeners and watchmen in ${c.name}, including ${listOf(areas,5)}. ${live.contact}. The company is registered with SECP and offers a 6-month free replacement.`],
     [`How can I arrange domestic staff in ${c.name}?`,`Write down the role, the duties, working hours, live-in or live-out arrangement, salary budget and your area of ${c.name} (for example ${c.areas.slice(0,2).join(' or ')}). Share the brief with estaff.pk, review suitable candidates, interview them and confirm the terms in writing before the start date.`],
     [`Which areas of ${c.name} are covered?`,`The ${c.name} guides cover ${c.areas.join(', ')}. If your area is not listed, share it in your brief; availability is confirmed for each requirement.`],
+    [`How much does domestic staff cost in ${c.name}?`,`${live.pay('maids-housekeepers')?`A maid usually earns ${live.pay('maids-housekeepers')}. `:''}Pay depends on the role, duties, hours, experience and whether the person lives in. Tell us the work and your budget and we will confirm the salary and the agency fee in writing before the search starts. Requesting staff is free.`],
+    [`Does estaff.pk have an office in ${c.name}?`,`The registered office is in Rawalpindi. Families in ${c.name} are served by phone, WhatsApp and online request, and you interview candidates before you decide.`],
     [`Which household roles can I find in ${c.name}?`,`Cooks and chefs, drivers, maids and housekeepers, nannies and babysitters, elderly care attendants, home nurses, gardeners, watchmen and caretakers, domestic couples and personal attendants.`],
     [`Can businesses in ${c.name} get recruitment, HR or payroll support?`,`Yes. Businesses in ${c.name} can discuss office recruitment, bulk hiring, executive search, HR outsourcing, payroll processing, staff screening and remote teams. These are national services delivered for each agreed scope.`],
     [`What should I check before hiring household staff in ${c.name}?`,`See the original CNIC and keep a copy, call at least two previous employers, and ask for a police character certificate issued by the police in ${p} for roles with access to your home, children, vehicle or elderly family members.`],
@@ -66,14 +77,16 @@ export function cityHubContent(c:City){
 }
 
 // ---------- City × role ----------
-export function cityRoleContent(c:City,slug:string){
+export function cityRoleContent(c:City,slug:string,live:LiveFacts){
   const r=roleInfo[slug];const svc=care(slug);const p=provinces[c.province].name;const cl=climateText[c.climate];
   const seed=c.slug+slug;const A=r.article;
   const title=`${r.agency} in ${c.name}`;
+  const near=listOf(c.areas.map(a=>shortArea(a,c.name)),4);const pay=live.pay(slug);
+  const facts=`${pay?`Usual salary: ${pay}. `:''}Every placement includes a 6-month free replacement. ${live.contact}.`;
   const answer=pick(seed+'a',[
-    `To arrange ${A} ${r.one} in ${c.name}, write down the duties, daily hours, live-in or live-out arrangement and salary budget, add your area (such as ${c.areas[0]}), and share the brief with estaff.pk. Interview shortlisted candidates, check their CNIC and references, and agree the terms in writing.`,
-    `In ${c.name}, the quickest way to find the right ${r.one} is a clear brief: what the work is, when it happens, where in ${c.name} you live and what you can pay. estaff.pk then helps you review candidates, check documents and references, and confirm everything in writing.`,
-    `Start with your household routine. A ${r.person} in ${c.name} should know the duties, hours, rest days and salary before the first day. Share those details and your area of ${c.name} with estaff.pk, then interview, check and agree terms in writing.`,
+    `You can hire ${A} ${r.person} in ${c.name} through estaff.pk: live-in, full-time or part-time, in areas such as ${near}. We shortlist candidates and check CNIC and references, and you interview before deciding. ${facts}`,
+    `estaff.pk arranges ${A} ${r.person} for homes in ${c.name}, including ${near}. Tell us the duties, hours and budget; we shortlist people with a checked CNIC and references for you to interview. ${facts}`,
+    `Looking for ${A} ${r.person} in ${c.name}? estaff.pk covers ${near} with live-in, full-time and part-time arrangements. Candidates’ CNIC and references are checked before you meet them. ${facts}`,
   ]);
   const local=[
     pick(seed+'l',[`${c.local}`,`${c.name} is in ${p}. ${c.local}`,`Local context matters: ${lc(c.local)}`]),
@@ -95,7 +108,7 @@ export function cityRoleContent(c:City,slug:string){
   ]);
   const variants=`Families in ${c.name} search for this in different ways, such as ${r.variants.slice(0,-1).map(v=>`${v} in ${c.name}`).join(', ')} or ${r.variants[r.variants.length-1]} in ${c.name}. ${pick(seed+'v',[`Whichever you need, the brief is what matters: live-in staff need a private room, meals, rest hours and a weekly day off; part-time staff need fixed hours on set days; full-time live-out staff need a clear start and finish time.`,`Choose the arrangement first. A live-in ${r.one} in ${c.name} needs quarters, meals and protected rest; a part-time ${r.one} needs set days and hours; a full-time live-out ${r.one} needs a realistic daily commute.`,`The label matters less than the details. Write down whether the ${r.one} will stay at your home, how many hours a day they work, and which day each week is their own.`])}`;
   const faqs:[string,string][]=[
-    [`How much does ${A} ${r.person} cost in ${c.name}?`,pick(seed+'c',[`There is no single rate: ${r.cost}. Salaries in ${c.name} also vary by experience and area. estaff.pk does not publish fixed prices; agree the salary, any fee and payment dates in writing before the start.`,`It depends on the job you describe. In ${c.name}, ${r.cost}. Put the agreed monthly salary, overtime and the weekly day off in writing; any agency fee is separate from the salary.`,`Pay in ${c.name} is agreed case by case, because ${r.cost}. Ask two or three candidates what they currently earn, then confirm the final figure, payment date and leave in writing.`])],
+    [`How much does ${A} ${r.person} cost in ${c.name}?`,pick(seed+'c',[`There is no single rate: ${r.cost}. Salaries in ${c.name} also vary by experience and area. Tell us the duties and your budget; the salary, agency fee and payment dates are confirmed in writing before the start.`,`It depends on the job you describe. In ${c.name}, ${r.cost}. Put the agreed monthly salary, overtime and the weekly day off in writing; any agency fee is separate from the salary.`,`Pay in ${c.name} is agreed case by case, because ${r.cost}. Ask two or three candidates what they currently earn, then confirm the final figure, payment date and leave in writing.`])],
     [`How do I choose ${A} ${r.person} in ${c.name}?`,pick(seed+'h',[`${r.choose} Compare every candidate against the same written brief.`,`Shortlist two or three people and treat them the same way. ${r.choose}`,`Start from your written brief for ${c.name}, then: ${lc(r.choose)}`])],
     [`What should I check before engaging ${A} ${r.person} in ${c.name}?`,`Check the original CNIC, call previous employers, confirm the candidate understands the duties and hours, and for roles with access to your home or family, ask for a police character certificate from the police in ${p}.`],
     [`How do I agree working hours with ${A} ${r.person} in ${c.name}?`,pick(seed+'w',[`${r.hours} ${cl.general}`,`${cl.general} ${r.hours}`,`${r.hours} In ${c.name}, also plan around ${cl.label}.`])],
@@ -105,13 +118,13 @@ export function cityRoleContent(c:City,slug:string){
 }
 
 // ---------- City × area ----------
-export function cityAreaContent(c:City,area:string){
+export function cityAreaContent(c:City,area:string,live:LiveFacts){
   const seed=c.slug+area;const p=provinces[c.province].name;
   const intro=pick(seed,[
-    `${area} is one of the ${c.name} localities covered by estaff.pk’s home and care guides. Families here can explore cooks, drivers, maids, nannies, elderly care and caretaker roles, starting with a brief that names ${area} as the reporting point.`,
-    `Looking for household help in ${area}, ${c.name}? Start with the role, the hours and whether the person will live in or come daily to ${area}. Then compare candidates against the same written brief.`,
-    `Homes in ${area} need the same thing as any well-run household in ${c.name}: clear duties, fair hours and checks before the first day. Use the role guides below to build your brief for ${area}.`,
-  ]);
+    `${area} is one of the ${c.name} localities estaff.pk serves. Families here can hire cooks, drivers, maids, nannies, elderly care attendants and caretakers, live-in or daily.`,
+    `Looking for household help in ${area}, ${c.name}? estaff.pk provides maids, cooks, drivers, nannies, care attendants and caretakers here, live-in, full-time or part-time.`,
+    `estaff.pk provides domestic staff for homes in ${area}, ${c.name}: maids, cooks, drivers, nannies, elderly care attendants and caretakers, live-in or coming daily.`,
+  ])+` CNIC and references are checked, and every placement includes a 6-month free replacement. ${live.contact}.`;
   const travel=pick(seed+'t',[
     `For daily (live-out) staff, agree how they will travel to ${area}, what time they must arrive, and who pays for transport if the route is long.`,
     `If the person will come to ${area} every day, confirm the commute and arrival time at the interview, and agree what happens on days when transport is disrupted.`,

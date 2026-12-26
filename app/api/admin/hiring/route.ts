@@ -1,4 +1,4 @@
-import {denyIfNotAdmin} from '../../../../lib/admin-guard';
+import {denyIfNotAdmin,refreshWholeSite} from '../../../../lib/admin-guard';
 import {go} from '../../../../lib/http';
 import {listJobs} from '../../../../lib/store';
 import {poolRoles,poolId} from '../../../../lib/pool';
@@ -30,7 +30,7 @@ export async function POST(req:Request){
     if(!min||!max||min>max||max>5000000){bad=true;continue;}
     for(const c of r.sector==='remote'?['pakistan']:cities.filter(c=>!hidden.has(c)))wanted.push({role:r.slug,city:c,min,max});
   }
-  s.pool={...s.pool,salaries};saveSettings(s);
+  s.pool={...s.pool,salaries};saveSettings(s);refreshWholeSite(); // city pages show these ranges
   if(bad&&!wanted.length)return go('/admin/jobs?msg=salary#hiring');
   const byId=new Map(rows.map(r=>[r.id,r]));const fresh:typeof wanted=[];
   for(const w of wanted){const id=poolId(w.role,w.city);const ex=byId.get(id);if(ex){byId.set(id,{...ex,salaryMin:w.min,salaryMax:w.max,validThrough:until});}else fresh.push(w);}

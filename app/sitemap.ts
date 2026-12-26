@@ -15,7 +15,7 @@ import {listAgencies} from '../lib/users';
 
 export const revalidate=3600;
 // Bump when the site's built-in page content changes.
-const CONTENT_UPDATED='2026-11-02';
+const CONTENT_UPDATED='2026-12-27';
 
 export default async function sitemap():Promise<MetadataRoute.Sitemap>{
   const openJobs=await listJobs();const articles=await allArticles();const agencies=await listAgencies('approved');
