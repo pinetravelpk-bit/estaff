@@ -13,9 +13,9 @@ describe('vertical slice', () => {
     expect((await anonymous.get('/health')).data).toMatchObject({ ok: true, aiProvider: 'offline' });
 
     // Sign up creates the user, the organization and an owner membership.
-    const { client, email } = await newTenant('Pine Park Hotel');
+    const { client, email } = await newTenant('Lakeview Hotel');
     const me = await client.get('/me');
-    expect(me.data).toMatchObject({ role: 'owner', organization: { name: 'Pine Park Hotel', plan: 'starter' }, user: { email } });
+    expect(me.data).toMatchObject({ role: 'owner', organization: { name: 'Lakeview Hotel', plan: 'starter' }, user: { email } });
     expect((await client.get('/templates')).data).toHaveLength(20);
 
     // Marketplace → a draft employee with no tools enabled.

@@ -173,13 +173,13 @@ describe('approvals and idempotency', () => {
 
     // Manual run of a to-do workflow: approve → pending → complete.
     const todo = (await client.post('/workflows', { name: 'Prepare quote', action: 'create_task', template: 'Prepare a quote for {{input}}' })).data;
-    const run = await client.post(`/workflows/${todo.id}/run`, { input: 'Pine Travel' }, { 'idempotency-key': 'click-1' });
+    const run = await client.post(`/workflows/${todo.id}/run`, { input: 'Northwind Tours' }, { 'idempotency-key': 'click-1' });
     expect(run.status).toBe(201);
-    await client.post(`/workflows/${todo.id}/run`, { input: 'Pine Travel' }, { 'idempotency-key': 'click-1' }); // double click
+    await client.post(`/workflows/${todo.id}/run`, { input: 'Northwind Tours' }, { 'idempotency-key': 'click-1' }); // double click
     tasks = (await client.get('/tasks')).data;
     expect(tasks).toHaveLength(2);
     const quote = tasks.find((task: any) => task.kind === 'workflow_task');
-    expect(quote).toMatchObject({ status: 'awaiting_approval', details: 'Prepare a quote for Pine Travel' });
+    expect(quote).toMatchObject({ status: 'awaiting_approval', details: 'Prepare a quote for Northwind Tours' });
     expect((await client.post(`/tasks/${quote.id}/complete`)).status).toBe(409);
     expect((await client.post(`/tasks/${quote.id}/approve`)).data.status).toBe('pending');
     expect((await client.post(`/tasks/${quote.id}/complete`)).data.status).toBe('completed');
