@@ -10,7 +10,7 @@ const POOL:Record<string,string>={'cooks-chefs':'cook',drivers:'driver','maids-h
 const LABEL:Record<string,string>={'cooks-chefs':'Cook','drivers':'Driver','maids-housekeepers':'Maid','nannies-babysitters':'Nanny','care-attendants':'Care attendant','home-nurses':'Home nurse',gardeners:'Gardener','watchmen-caretakers':'Watchman','domestic-couples':'Domestic couple','personal-attendants':'Personal attendant'};
 export function contactLine(){const c=getSettings().contact;if(!c.phone)return 'Send a request on estaff.pk';return c.whatsapp===c.phone?`Call or WhatsApp ${c.phone}`:`Call ${c.phone}`;}
 export const phoneNumbers=()=>{const c=getSettings().contact;return {phone:c.phone,whatsapp:c.whatsapp};};
-// Monthly ranges the team has entered in Admin → Jobs. Nothing is shown until they are filled in.
+// Monthly ranges the team has entered in Admin → Jobs. Until they are filled in, pages say "market competitive salary".
 export function salaryRange(role:string){const r=getSettings().pool.salaries[POOL[role]];return r&&r[0]>0&&r[1]>=r[0]?`PKR ${r[0].toLocaleString('en')}–${r[1].toLocaleString('en')} a month`:'';}
 
 // Current phone line and salary ranges, passed into the text builders in national.ts.
@@ -25,7 +25,7 @@ export function cityFacts(city:string,areas:string[],role?:string):[string,strin
     ['Working arrangement','Live-in (24 hours), full-time daily or part-time'],
     ['Checks','CNIC and previous employer references; police character certificate requested for home-based roles'],
     ['Replacement','Free replacement for 6 months if the person leaves or does not work out'],
-    ...(pay?[['Usual salary',pay+'. The final salary depends on duties, hours and experience'] as [string,string]]:[]),
+    ['Salary',(pay||'Market competitive salary')+', based on duties, hours and experience. Confirmed in writing before the start'],
     ['Fees','Free to request. The agency fee is agreed in writing before the search starts; job seekers never pay'],
     ['Company',`${company.legalName}, SECP registration ${company.secpCuin}; registered office in Rawalpindi`],
   ];

@@ -29,7 +29,7 @@ export const islamabadTargets:Record<string,Target>={
   faqs:[
     ['Is home care a good alternative to an old age home in Islamabad?','For many families, yes. A home care attendant lets your parent stay in familiar surroundings with family nearby. If round-the-clock medical supervision is needed, discuss it with their doctor first.'],
     ['Do you provide live-in elder care in Islamabad?','Yes. Live-in attendants are common in Islamabad and Rawalpindi. Agree the room, meals, rest hours and weekly day off in writing.'],
-    ['How much do elder care services in Islamabad cost?','It depends on live-in or shift work, hours, the care needed and experience. Salary and any fee are agreed in writing before the start; there are no hidden charges.'],
+    ['How much do elder care services in Islamabad cost?','Attendants are paid a market competitive salary. The amount depends on live-in or shift work, hours, the care needed and experience. Salary and any fee are agreed in writing before the start; there are no hidden charges.'],
     ['Can I get a female attendant for my mother?','Yes. State your preference in the brief; many families ask for a female attendant for personal care.'],
   ],
 },
@@ -49,7 +49,7 @@ export const islamabadTargets:Record<string,Target>={
   faqs:[
     ['What is the difference between a home nurse and a patient attendant?','A home nurse is qualified for clinical tasks such as injections, drips and wound care. A patient attendant helps with daily care such as bathing, feeding and mobility. Many patients need both.'],
     ['Can I get a 24-hour nurse at home in Islamabad?','Yes. Round-the-clock care is usually arranged as two 12-hour shifts or a live-in nurse with agreed rest periods.'],
-    ['How much do home nursing services cost in Islamabad?','It depends on the qualification, shift length and the patient’s needs. Charges are agreed in writing before the start.'],
+    ['How much do home nursing services cost in Islamabad?','Nurses are paid at market competitive rates. The amount depends on the qualification, shift length and the patient’s needs. Charges are agreed in writing before the start.'],
     ['Do you provide patient care after surgery?','Yes. Share the discharge summary and the doctor’s instructions so we can match the right nurse or attendant.'],
   ],
 },
@@ -70,7 +70,7 @@ drivers:{
     ['How do I hire a driver in Islamabad?','Share the vehicle, routes, hours and salary budget. We check licence, CNIC and references, and you interview and test-drive shortlisted drivers.'],
     ['Can I hire a part-time driver for school runs?','Yes. Part-time drivers for morning and afternoon school runs are common in Islamabad.'],
     ['Do you provide chauffeurs for executives?','Yes. Tell us the vehicle, schedule and dress or conduct expectations for a corporate or executive driver.'],
-    ['What is a driver’s salary in Islamabad?','It depends on hours, overtime, live-in or live-out and experience. Agree it in writing before the start.'],
+    ['What is a driver’s salary in Islamabad?','A market competitive salary. The amount depends on hours, overtime, live-in or live-out and experience. Agree it in writing before the start.'],
   ],
 },
 'cooks-chefs':{
@@ -90,7 +90,7 @@ drivers:{
     ['How do I hire a cook in Islamabad?','Write down your menu, family size, hours and budget. We shortlist cooks with checked references, and you hold a cooking trial before deciding.'],
     ['Can I hire a female cook in Islamabad?','Yes. State your preference in the brief.'],
     ['Do you provide part-time cooks?','Yes. Part-time cooks for lunch or dinner only are common, especially for working couples.'],
-    ['What is a cook’s salary in Islamabad?','It depends on skills, hours, live-in or live-out and family size. Agree it in writing before the start.'],
+    ['What is a cook’s salary in Islamabad?','A market competitive salary. The amount depends on skills, hours, live-in or live-out and family size. Agree it in writing before the start.'],
   ],
 },
 'maids-housekeepers':{
@@ -107,7 +107,7 @@ drivers:{
   ],
   related:['home maid services in Islamabad','house maid agency Islamabad','live-in maid Islamabad','part-time maid Islamabad','housekeeper in Islamabad','maid in Rawalpindi'],
   faqs:[
-    ['How much does a house maid cost in Islamabad?','It depends on live-in or live-out work, hours, duties and experience. The salary and any fee are agreed in writing before the start.'],
+    ['How much does a house maid cost in Islamabad?','Maids are paid a market competitive salary. The amount depends on live-in or live-out work, hours, duties and experience. The salary and any fee are agreed in writing before the start.'],
     ['Can I hire a live-in maid in Islamabad?','Yes. Provide a private room, meals, agreed rest hours and a weekly day off, and put these in writing.'],
     ['Do you provide part-time maids?','Yes. Part-time maids for a few hours a day or a few days a week are common in Islamabad.'],
     ['Do you offer one-time house cleaning?','Our focus is long-term household staff. For deep cleaning only, tell us the job; we will say if it fits our service.'],
@@ -130,7 +130,7 @@ drivers:{
     ['How do I find a reliable nanny in Islamabad?','Describe your child’s age, routine and hours. We check CNIC and references, and you interview and hold a paid trial day before deciding.'],
     ['Do you provide babysitters for evenings?','Yes. Babysitters for evenings and occasional help can be arranged; agree how they get home safely.'],
     ['Can I hire a nanny for a newborn?','Yes. Ask for experience with infant feeding, sleep routines and safe bathing.'],
-    ['How much do nanny services cost in Islamabad?','It depends on the children’s ages, hours and live-in or live-out. Salary and any fee are agreed in writing before the start.'],
+    ['How much do nanny services cost in Islamabad?','Nannies are paid a market competitive salary. The amount depends on the children’s ages, hours and live-in or live-out. Salary and any fee are agreed in writing before the start.'],
   ],
 },
 };
