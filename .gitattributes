@@ -1,2 +1,0 @@
-# Workforce AI is a separate application; keep it out of the estaff.pk deploy archive (scripts/deploy.sh uses git archive).
-workforce-ai export-ignore
