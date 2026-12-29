@@ -1,0 +1,170 @@
+[
+ {
+  "category": "Materials",
+  "item": "Cement",
+  "slug": "cement",
+  "unit": "bag/brand/weight",
+  "cadence": "Daily or on change"
+ },
+ {
+  "category": "Materials",
+  "item": "Sarya / steel",
+  "slug": "sarya",
+  "unit": "kg or ton/grade/brand",
+  "cadence": "Daily or on change"
+ },
+ {
+  "category": "Materials",
+  "item": "Bricks",
+  "slug": "bricks",
+  "unit": "piece or 1,000/grade",
+  "cadence": "Daily or on change"
+ },
+ {
+  "category": "Materials",
+  "item": "Sand",
+  "slug": "sand",
+  "unit": "cubic ft or cubic m/grade",
+  "cadence": "Daily or on change"
+ },
+ {
+  "category": "Materials",
+  "item": "Crush / gravel",
+  "slug": "crush",
+  "unit": "cubic ft or cubic m/grade",
+  "cadence": "Daily or on change"
+ },
+ {
+  "category": "Materials",
+  "item": "Ready mix concrete",
+  "slug": "ready-mix-concrete",
+  "unit": "cubic m/grade",
+  "cadence": "On quote/change"
+ },
+ {
+  "category": "Finishing",
+  "item": "Tiles",
+  "slug": "tiles",
+  "unit": "sq ft/sq m/box/size",
+  "cadence": "On change"
+ },
+ {
+  "category": "Finishing",
+  "item": "Paint",
+  "slug": "paint",
+  "unit": "litre/bucket/brand",
+  "cadence": "On change"
+ },
+ {
+  "category": "Finishing",
+  "item": "Marble & stone",
+  "slug": "marble-and-stone",
+  "unit": "sq ft/grade",
+  "cadence": "On change"
+ },
+ {
+  "category": "Finishing",
+  "item": "Wood",
+  "slug": "wood",
+  "unit": "volume/species/grade",
+  "cadence": "On change"
+ },
+ {
+  "category": "Finishing",
+  "item": "Sanitary fixtures",
+  "slug": "sanitary-fixtures",
+  "unit": "piece/model",
+  "cadence": "On change"
+ },
+ {
+  "category": "Finishing",
+  "item": "Glass",
+  "slug": "glass",
+  "unit": "sq ft/thickness",
+  "cadence": "On change"
+ },
+ {
+  "category": "Solar",
+  "item": "Solar panels",
+  "slug": "solar-panels",
+  "unit": "Watt or panel/model",
+  "cadence": "Daily or on change"
+ },
+ {
+  "category": "Solar",
+  "item": "Inverters",
+  "slug": "inverters",
+  "unit": "unit/model/kW",
+  "cadence": "On change"
+ },
+ {
+  "category": "Solar",
+  "item": "Batteries",
+  "slug": "batteries",
+  "unit": "unit/model/kWh or Ah",
+  "cadence": "On change"
+ },
+ {
+  "category": "Electrical",
+  "item": "Cable",
+  "slug": "cable",
+  "unit": "metre/gauge/material",
+  "cadence": "On change"
+ },
+ {
+  "category": "Electrical",
+  "item": "AC",
+  "slug": "ac",
+  "unit": "unit/model/tonnage",
+  "cadence": "On change"
+ },
+ {
+  "category": "Electrical",
+  "item": "Generator",
+  "slug": "generator",
+  "unit": "unit/model/kVA",
+  "cadence": "On change"
+ },
+ {
+  "category": "Labour",
+  "item": "Mistri / mason",
+  "slug": "mistri",
+  "unit": "day/hour or task",
+  "cadence": "Weekly/on change"
+ },
+ {
+  "category": "Labour",
+  "item": "Electrician",
+  "slug": "electrician",
+  "unit": "day/hour or task",
+  "cadence": "Weekly/on change"
+ },
+ {
+  "category": "Labour",
+  "item": "Plumber",
+  "slug": "plumber",
+  "unit": "day/hour or task",
+  "cadence": "Weekly/on change"
+ },
+ {
+  "category": "Labour",
+  "item": "Painter",
+  "slug": "painter",
+  "unit": "day/hour or sq ft",
+  "cadence": "Weekly/on change"
+ },
+ {
+  "category": "Labour",
+  "item": "Carpenter",
+  "slug": "carpenter",
+  "unit": "day/hour or task",
+  "cadence": "Weekly/on change"
+ },
+ {
+  "category": "Utility",
+  "item": "Electricity tariff",
+  "slug": "electricity-tariff",
+  "unit": "PKR/kWh approved slab",
+  "cadence": "Official change"
+ }
+]

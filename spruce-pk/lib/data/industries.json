@@ -1,0 +1,1038 @@
+[
+ {
+  "label": "Travel & Tourism",
+  "slug": "travel-and-tourism",
+  "subs": [
+   {
+    "label": "Travel agencies",
+    "slug": "travel-agencies"
+   },
+   {
+    "label": "Tour operators",
+    "slug": "tour-operators"
+   },
+   {
+    "label": "Visa consultants",
+    "slug": "visa-consultants"
+   },
+   {
+    "label": "Car rentals",
+    "slug": "car-rentals"
+   },
+   {
+    "label": "Ticketing",
+    "slug": "ticketing"
+   },
+   {
+    "label": "Destination management",
+    "slug": "destination-management"
+   }
+  ]
+ },
+ {
+  "label": "Hospitality",
+  "slug": "hospitality",
+  "subs": [
+   {
+    "label": "Hotels",
+    "slug": "hotels"
+   },
+   {
+    "label": "Resorts",
+    "slug": "resorts"
+   },
+   {
+    "label": "Guest houses",
+    "slug": "guest-houses"
+   },
+   {
+    "label": "Family cottages",
+    "slug": "family-cottages"
+   },
+   {
+    "label": "Hostels",
+    "slug": "hostels"
+   },
+   {
+    "label": "Restaurants",
+    "slug": "restaurants"
+   },
+   {
+    "label": "Cafes",
+    "slug": "cafes"
+   },
+   {
+    "label": "Caterers",
+    "slug": "caterers"
+   }
+  ]
+ },
+ {
+  "label": "Information Technology",
+  "slug": "information-technology",
+  "subs": [
+   {
+    "label": "Software houses",
+    "slug": "software-houses"
+   },
+   {
+    "label": "IT services",
+    "slug": "it-services"
+   },
+   {
+    "label": "AI companies",
+    "slug": "ai-companies"
+   },
+   {
+    "label": "SaaS",
+    "slug": "saas"
+   },
+   {
+    "label": "Web development",
+    "slug": "web-development"
+   },
+   {
+    "label": "Mobile apps",
+    "slug": "mobile-apps"
+   },
+   {
+    "label": "Cloud services",
+    "slug": "cloud-services"
+   },
+   {
+    "label": "Cybersecurity",
+    "slug": "cybersecurity"
+   }
+  ]
+ },
+ {
+  "label": "Digital Marketing",
+  "slug": "digital-marketing",
+  "subs": [
+   {
+    "label": "SEO",
+    "slug": "seo"
+   },
+   {
+    "label": "PPC",
+    "slug": "ppc"
+   },
+   {
+    "label": "Advertising",
+    "slug": "advertising"
+   },
+   {
+    "label": "Social media",
+    "slug": "social-media"
+   },
+   {
+    "label": "Branding",
+    "slug": "branding"
+   },
+   {
+    "label": "Creative agencies",
+    "slug": "creative-agencies"
+   },
+   {
+    "label": "PR",
+    "slug": "pr"
+   }
+  ]
+ },
+ {
+  "label": "Healthcare",
+  "slug": "healthcare",
+  "subs": [
+   {
+    "label": "Hospitals",
+    "slug": "hospitals"
+   },
+   {
+    "label": "Medical clinics",
+    "slug": "medical-clinics"
+   },
+   {
+    "label": "Dental clinics",
+    "slug": "dental-clinics"
+   },
+   {
+    "label": "Diagnostics",
+    "slug": "diagnostics"
+   },
+   {
+    "label": "Labs",
+    "slug": "labs"
+   },
+   {
+    "label": "Rehabilitation",
+    "slug": "rehabilitation"
+   },
+   {
+    "label": "Home healthcare",
+    "slug": "home-healthcare"
+   },
+   {
+    "label": "Telemedicine",
+    "slug": "telemedicine"
+   }
+  ]
+ },
+ {
+  "label": "Pharmaceutical",
+  "slug": "pharmaceutical",
+  "subs": [
+   {
+    "label": "Manufacturers",
+    "slug": "manufacturers"
+   },
+   {
+    "label": "Distributors",
+    "slug": "distributors"
+   },
+   {
+    "label": "Pharmacies",
+    "slug": "pharmacies"
+   },
+   {
+    "label": "Medical equipment",
+    "slug": "medical-equipment"
+   },
+   {
+    "label": "Laboratory supplies",
+    "slug": "laboratory-supplies"
+   }
+  ]
+ },
+ {
+  "label": "Oil & Gas",
+  "slug": "oil-and-gas",
+  "subs": [
+   {
+    "label": "Exploration",
+    "slug": "exploration"
+   },
+   {
+    "label": "Oilfield services",
+    "slug": "oilfield-services"
+   },
+   {
+    "label": "Refineries",
+    "slug": "refineries"
+   },
+   {
+    "label": "Gas companies",
+    "slug": "gas-companies"
+   },
+   {
+    "label": "Petroleum distributors",
+    "slug": "petroleum-distributors"
+   },
+   {
+    "label": "Fuel retailers",
+    "slug": "fuel-retailers"
+   }
+  ]
+ },
+ {
+  "label": "Energy & Solar",
+  "slug": "energy-and-solar",
+  "subs": [
+   {
+    "label": "Solar installers",
+    "slug": "solar-installers"
+   },
+   {
+    "label": "Panel suppliers",
+    "slug": "panel-suppliers"
+   },
+   {
+    "label": "Battery suppliers",
+    "slug": "battery-suppliers"
+   },
+   {
+    "label": "Inverters",
+    "slug": "inverters"
+   },
+   {
+    "label": "Power generation",
+    "slug": "power-generation"
+   },
+   {
+    "label": "Renewables",
+    "slug": "renewables"
+   }
+  ]
+ },
+ {
+  "label": "Construction",
+  "slug": "construction",
+  "subs": [
+   {
+    "label": "Builders",
+    "slug": "builders"
+   },
+   {
+    "label": "Civil contractors",
+    "slug": "civil-contractors"
+   },
+   {
+    "label": "Commercial contractors",
+    "slug": "commercial-contractors"
+   },
+   {
+    "label": "Renovation",
+    "slug": "renovation"
+   },
+   {
+    "label": "Engineering consultants",
+    "slug": "engineering-consultants"
+   },
+   {
+    "label": "Material suppliers",
+    "slug": "material-suppliers"
+   }
+  ]
+ },
+ {
+  "label": "Real Estate",
+  "slug": "real-estate",
+  "subs": [
+   {
+    "label": "Property agencies",
+    "slug": "property-agencies"
+   },
+   {
+    "label": "Developers",
+    "slug": "developers"
+   },
+   {
+    "label": "Housing societies",
+    "slug": "housing-societies"
+   },
+   {
+    "label": "Property managers",
+    "slug": "property-managers"
+   },
+   {
+    "label": "Valuers",
+    "slug": "valuers"
+   }
+  ]
+ },
+ {
+  "label": "Architecture",
+  "slug": "architecture",
+  "subs": [
+   {
+    "label": "Architects",
+    "slug": "architects"
+   },
+   {
+    "label": "Interior designers",
+    "slug": "interior-designers"
+   },
+   {
+    "label": "Landscape architects",
+    "slug": "landscape-architects"
+   },
+   {
+    "label": "3D visualizers",
+    "slug": "3d-visualizers"
+   },
+   {
+    "label": "Drafting services",
+    "slug": "drafting-services"
+   }
+  ]
+ },
+ {
+  "label": "Manufacturing",
+  "slug": "manufacturing",
+  "subs": [
+   {
+    "label": "Industrial factories",
+    "slug": "industrial-factories"
+   },
+   {
+    "label": "Machinery",
+    "slug": "machinery"
+   },
+   {
+    "label": "Packaging",
+    "slug": "packaging"
+   },
+   {
+    "label": "Electronics",
+    "slug": "electronics"
+   },
+   {
+    "label": "Metal fabrication",
+    "slug": "metal-fabrication"
+   },
+   {
+    "label": "Plastics",
+    "slug": "plastics"
+   }
+  ]
+ },
+ {
+  "label": "Textile & Garments",
+  "slug": "textile-and-garments",
+  "subs": [
+   {
+    "label": "Textile mills",
+    "slug": "textile-mills"
+   },
+   {
+    "label": "Fabric suppliers",
+    "slug": "fabric-suppliers"
+   },
+   {
+    "label": "Garments",
+    "slug": "garments"
+   },
+   {
+    "label": "Fashion brands",
+    "slug": "fashion-brands"
+   },
+   {
+    "label": "Exporters",
+    "slug": "exporters"
+   }
+  ]
+ },
+ {
+  "label": "Import & Export",
+  "slug": "import-and-export",
+  "subs": [
+   {
+    "label": "Importers",
+    "slug": "importers"
+   },
+   {
+    "label": "Exporters",
+    "slug": "exporters"
+   },
+   {
+    "label": "Trading companies",
+    "slug": "trading-companies"
+   },
+   {
+    "label": "Customs brokers",
+    "slug": "customs-brokers"
+   }
+  ]
+ },
+ {
+  "label": "Logistics",
+  "slug": "logistics",
+  "subs": [
+   {
+    "label": "Courier",
+    "slug": "courier"
+   },
+   {
+    "label": "Cargo",
+    "slug": "cargo"
+   },
+   {
+    "label": "Freight forwarding",
+    "slug": "freight-forwarding"
+   },
+   {
+    "label": "Warehousing",
+    "slug": "warehousing"
+   },
+   {
+    "label": "Transport",
+    "slug": "transport"
+   },
+   {
+    "label": "Movers",
+    "slug": "movers"
+   }
+  ]
+ },
+ {
+  "label": "Finance & Insurance",
+  "slug": "finance-and-insurance",
+  "subs": [
+   {
+    "label": "Banks",
+    "slug": "banks"
+   },
+   {
+    "label": "Microfinance",
+    "slug": "microfinance"
+   },
+   {
+    "label": "Insurance",
+    "slug": "insurance"
+   },
+   {
+    "label": "Fintech",
+    "slug": "fintech"
+   },
+   {
+    "label": "Payment services",
+    "slug": "payment-services"
+   },
+   {
+    "label": "Financial institutions",
+    "slug": "financial-institutions"
+   }
+  ]
+ },
+ {
+  "label": "Professional Services",
+  "slug": "professional-services",
+  "subs": [
+   {
+    "label": "Law firms",
+    "slug": "law-firms"
+   },
+   {
+    "label": "Accountants",
+    "slug": "accountants"
+   },
+   {
+    "label": "Auditors",
+    "slug": "auditors"
+   },
+   {
+    "label": "Tax consultants",
+    "slug": "tax-consultants"
+   },
+   {
+    "label": "Management consultants",
+    "slug": "management-consultants"
+   },
+   {
+    "label": "Translation",
+    "slug": "translation"
+   }
+  ]
+ },
+ {
+  "label": "Staffing & Recruitment",
+  "slug": "staffing-and-recruitment",
+  "subs": [
+   {
+    "label": "Recruitment",
+    "slug": "recruitment"
+   },
+   {
+    "label": "Domestic staff",
+    "slug": "domestic-staff"
+   },
+   {
+    "label": "HR outsourcing",
+    "slug": "hr-outsourcing"
+   },
+   {
+    "label": "Payroll",
+    "slug": "payroll"
+   },
+   {
+    "label": "Executive search",
+    "slug": "executive-search"
+   },
+   {
+    "label": "Remote staffing",
+    "slug": "remote-staffing"
+   }
+  ]
+ },
+ {
+  "label": "Education",
+  "slug": "education",
+  "subs": [
+   {
+    "label": "Schools",
+    "slug": "schools"
+   },
+   {
+    "label": "Colleges",
+    "slug": "colleges"
+   },
+   {
+    "label": "Universities",
+    "slug": "universities"
+   },
+   {
+    "label": "Academies",
+    "slug": "academies"
+   },
+   {
+    "label": "Training institutes",
+    "slug": "training-institutes"
+   },
+   {
+    "label": "EdTech",
+    "slug": "edtech"
+   },
+   {
+    "label": "Tutors",
+    "slug": "tutors"
+   }
+  ]
+ },
+ {
+  "label": "Telecommunications",
+  "slug": "telecommunications",
+  "subs": [
+   {
+    "label": "Mobile networks",
+    "slug": "mobile-networks"
+   },
+   {
+    "label": "ISPs",
+    "slug": "isps"
+   },
+   {
+    "label": "Fiber providers",
+    "slug": "fiber-providers"
+   },
+   {
+    "label": "Telecom contractors",
+    "slug": "telecom-contractors"
+   }
+  ]
+ },
+ {
+  "label": "Automotive",
+  "slug": "automotive",
+  "subs": [
+   {
+    "label": "Car dealerships",
+    "slug": "car-dealerships"
+   },
+   {
+    "label": "Used cars",
+    "slug": "used-cars"
+   },
+   {
+    "label": "Workshops",
+    "slug": "workshops"
+   },
+   {
+    "label": "Auto parts",
+    "slug": "auto-parts"
+   },
+   {
+    "label": "Tyres",
+    "slug": "tyres"
+   },
+   {
+    "label": "Car rentals",
+    "slug": "car-rentals"
+   }
+  ]
+ },
+ {
+  "label": "Agriculture",
+  "slug": "agriculture",
+  "subs": [
+   {
+    "label": "Farms",
+    "slug": "farms"
+   },
+   {
+    "label": "Seeds",
+    "slug": "seeds"
+   },
+   {
+    "label": "Fertilizers",
+    "slug": "fertilizers"
+   },
+   {
+    "label": "Agricultural machinery",
+    "slug": "agricultural-machinery"
+   },
+   {
+    "label": "Agri suppliers",
+    "slug": "agri-suppliers"
+   },
+   {
+    "label": "Dairy",
+    "slug": "dairy"
+   }
+  ]
+ },
+ {
+  "label": "Food & Beverage",
+  "slug": "food-and-beverage",
+  "subs": [
+   {
+    "label": "Food manufacturers",
+    "slug": "food-manufacturers"
+   },
+   {
+    "label": "Bakeries",
+    "slug": "bakeries"
+   },
+   {
+    "label": "Beverages",
+    "slug": "beverages"
+   },
+   {
+    "label": "Catering",
+    "slug": "catering"
+   },
+   {
+    "label": "Food distributors",
+    "slug": "food-distributors"
+   }
+  ]
+ },
+ {
+  "label": "Retail & Wholesale",
+  "slug": "retail-and-wholesale",
+  "subs": [
+   {
+    "label": "Retail stores",
+    "slug": "retail-stores"
+   },
+   {
+    "label": "Supermarkets",
+    "slug": "supermarkets"
+   },
+   {
+    "label": "Wholesale distributors",
+    "slug": "wholesale-distributors"
+   },
+   {
+    "label": "Shopping malls",
+    "slug": "shopping-malls"
+   }
+  ]
+ },
+ {
+  "label": "E-commerce",
+  "slug": "e-commerce",
+  "subs": [
+   {
+    "label": "Online stores",
+    "slug": "online-stores"
+   },
+   {
+    "label": "Marketplaces",
+    "slug": "marketplaces"
+   },
+   {
+    "label": "D2C brands",
+    "slug": "d2c-brands"
+   },
+   {
+    "label": "Fulfillment",
+    "slug": "fulfillment"
+   }
+  ]
+ },
+ {
+  "label": "Media & Entertainment",
+  "slug": "media-and-entertainment",
+  "subs": [
+   {
+    "label": "TV",
+    "slug": "tv"
+   },
+   {
+    "label": "Production houses",
+    "slug": "production-houses"
+   },
+   {
+    "label": "News",
+    "slug": "news"
+   },
+   {
+    "label": "Photography",
+    "slug": "photography"
+   },
+   {
+    "label": "Events",
+    "slug": "events"
+   },
+   {
+    "label": "Publishing",
+    "slug": "publishing"
+   }
+  ]
+ },
+ {
+  "label": "Security",
+  "slug": "security",
+  "subs": [
+   {
+    "label": "Security agencies",
+    "slug": "security-agencies"
+   },
+   {
+    "label": "CCTV installation",
+    "slug": "cctv-installation"
+   },
+   {
+    "label": "Access control",
+    "slug": "access-control"
+   },
+   {
+    "label": "Alarm services",
+    "slug": "alarm-services"
+   }
+  ]
+ },
+ {
+  "label": "Electronics",
+  "slug": "electronics",
+  "subs": [
+   {
+    "label": "Appliance brands",
+    "slug": "appliance-brands"
+   },
+   {
+    "label": "Electronics stores",
+    "slug": "electronics-stores"
+   },
+   {
+    "label": "Repair shops",
+    "slug": "repair-shops"
+   },
+   {
+    "label": "Distributors",
+    "slug": "distributors"
+   }
+  ]
+ },
+ {
+  "label": "Chemicals",
+  "slug": "chemicals",
+  "subs": [
+   {
+    "label": "Industrial chemicals",
+    "slug": "industrial-chemicals"
+   },
+   {
+    "label": "Paint manufacturers",
+    "slug": "paint-manufacturers"
+   },
+   {
+    "label": "Plastic raw materials",
+    "slug": "plastic-raw-materials"
+   },
+   {
+    "label": "Cleaning supplies",
+    "slug": "cleaning-supplies"
+   }
+  ]
+ },
+ {
+  "label": "Mining & Minerals",
+  "slug": "mining-and-minerals",
+  "subs": [
+   {
+    "label": "Mining firms",
+    "slug": "mining-firms"
+   },
+   {
+    "label": "Mineral processing",
+    "slug": "mineral-processing"
+   },
+   {
+    "label": "Aggregates",
+    "slug": "aggregates"
+   },
+   {
+    "label": "Stone suppliers",
+    "slug": "stone-suppliers"
+   }
+  ]
+ },
+ {
+  "label": "Beauty & Wellness",
+  "slug": "beauty-and-wellness",
+  "subs": [
+   {
+    "label": "Salons",
+    "slug": "salons"
+   },
+   {
+    "label": "Spas",
+    "slug": "spas"
+   },
+   {
+    "label": "Beauty brands",
+    "slug": "beauty-brands"
+   },
+   {
+    "label": "Fitness centres",
+    "slug": "fitness-centres"
+   },
+   {
+    "label": "Wellness studios",
+    "slug": "wellness-studios"
+   }
+  ]
+ },
+ {
+  "label": "Sports",
+  "slug": "sports",
+  "subs": [
+   {
+    "label": "Sports goods",
+    "slug": "sports-goods"
+   },
+   {
+    "label": "Sports clubs",
+    "slug": "sports-clubs"
+   },
+   {
+    "label": "Academies",
+    "slug": "academies"
+   },
+   {
+    "label": "Fitness equipment",
+    "slug": "fitness-equipment"
+   }
+  ]
+ },
+ {
+  "label": "Furniture & Home",
+  "slug": "furniture-and-home",
+  "subs": [
+   {
+    "label": "Furniture manufacturers",
+    "slug": "furniture-manufacturers"
+   },
+   {
+    "label": "Showrooms",
+    "slug": "showrooms"
+   },
+   {
+    "label": "Interior furnishings",
+    "slug": "interior-furnishings"
+   },
+   {
+    "label": "Home decor",
+    "slug": "home-decor"
+   }
+  ]
+ },
+ {
+  "label": "Environmental",
+  "slug": "environmental",
+  "subs": [
+   {
+    "label": "Recycling",
+    "slug": "recycling"
+   },
+   {
+    "label": "Waste management",
+    "slug": "waste-management"
+   },
+   {
+    "label": "Environmental consultants",
+    "slug": "environmental-consultants"
+   },
+   {
+    "label": "Water treatment",
+    "slug": "water-treatment"
+   }
+  ]
+ },
+ {
+  "label": "NGOs & Organizations",
+  "slug": "ngos-and-organizations",
+  "subs": [
+   {
+    "label": "Nonprofits",
+    "slug": "nonprofits"
+   },
+   {
+    "label": "Welfare organizations",
+    "slug": "welfare-organizations"
+   },
+   {
+    "label": "Charities",
+    "slug": "charities"
+   },
+   {
+    "label": "Trade associations",
+    "slug": "trade-associations"
+   }
+  ]
+ },
+ {
+  "label": "Events",
+  "slug": "events",
+  "subs": [
+   {
+    "label": "Event planners",
+    "slug": "event-planners"
+   },
+   {
+    "label": "Wedding halls",
+    "slug": "wedding-halls"
+   },
+   {
+    "label": "Marquees",
+    "slug": "marquees"
+   },
+   {
+    "label": "Exhibition companies",
+    "slug": "exhibition-companies"
+   },
+   {
+    "label": "AV services",
+    "slug": "av-services"
+   }
+  ]
+ },
+ {
+  "label": "Home Services",
+  "slug": "home-services",
+  "subs": [
+   {
+    "label": "Cleaning",
+    "slug": "cleaning"
+   },
+   {
+    "label": "Pest control",
+    "slug": "pest-control"
+   },
+   {
+    "label": "Domestic staffing",
+    "slug": "domestic-staffing"
+   },
+   {
+    "label": "Appliance repair",
+    "slug": "appliance-repair"
+   },
+   {
+    "label": "Maintenance",
+    "slug": "maintenance"
+   }
+  ]
+ },
+ {
+  "label": "Aviation",
+  "slug": "aviation",
+  "subs": [
+   {
+    "label": "Airlines",
+    "slug": "airlines"
+   },
+   {
+    "label": "Ground handling",
+    "slug": "ground-handling"
+   },
+   {
+    "label": "Aviation maintenance",
+    "slug": "aviation-maintenance"
+   },
+   {
+    "label": "Aviation service providers",
+    "slug": "aviation-service-providers"
+   }
+  ]
+ }
+]

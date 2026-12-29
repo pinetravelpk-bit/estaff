@@ -1,0 +1,154 @@
+[
+ {
+  "name": "Islamabad",
+  "slug": "islamabad"
+ },
+ {
+  "name": "Rawalpindi",
+  "slug": "rawalpindi"
+ },
+ {
+  "name": "Lahore",
+  "slug": "lahore"
+ },
+ {
+  "name": "Karachi",
+  "slug": "karachi"
+ },
+ {
+  "name": "Faisalabad",
+  "slug": "faisalabad"
+ },
+ {
+  "name": "Multan",
+  "slug": "multan"
+ },
+ {
+  "name": "Peshawar",
+  "slug": "peshawar"
+ },
+ {
+  "name": "Quetta",
+  "slug": "quetta"
+ },
+ {
+  "name": "Gujranwala",
+  "slug": "gujranwala"
+ },
+ {
+  "name": "Sialkot",
+  "slug": "sialkot"
+ },
+ {
+  "name": "Hyderabad",
+  "slug": "hyderabad"
+ },
+ {
+  "name": "Sukkur",
+  "slug": "sukkur"
+ },
+ {
+  "name": "Bahawalpur",
+  "slug": "bahawalpur"
+ },
+ {
+  "name": "Sargodha",
+  "slug": "sargodha"
+ },
+ {
+  "name": "Abbottabad",
+  "slug": "abbottabad"
+ },
+ {
+  "name": "Mardan",
+  "slug": "mardan"
+ },
+ {
+  "name": "Swat",
+  "slug": "swat"
+ },
+ {
+  "name": "Dera Ghazi Khan",
+  "slug": "dera-ghazi-khan"
+ },
+ {
+  "name": "Rahim Yar Khan",
+  "slug": "rahim-yar-khan"
+ },
+ {
+  "name": "Gujrat",
+  "slug": "gujrat"
+ },
+ {
+  "name": "Jhelum",
+  "slug": "jhelum"
+ },
+ {
+  "name": "Wah Cantt",
+  "slug": "wah-cantt"
+ },
+ {
+  "name": "Taxila",
+  "slug": "taxila"
+ },
+ {
+  "name": "Sheikhupura",
+  "slug": "sheikhupura"
+ },
+ {
+  "name": "Kasur",
+  "slug": "kasur"
+ },
+ {
+  "name": "Okara",
+  "slug": "okara"
+ },
+ {
+  "name": "Sahiwal",
+  "slug": "sahiwal"
+ },
+ {
+  "name": "Chiniot",
+  "slug": "chiniot"
+ },
+ {
+  "name": "Larkana",
+  "slug": "larkana"
+ },
+ {
+  "name": "Mirpur Khas",
+  "slug": "mirpur-khas"
+ },
+ {
+  "name": "Gwadar",
+  "slug": "gwadar"
+ },
+ {
+  "name": "Gilgit",
+  "slug": "gilgit"
+ },
+ {
+  "name": "Skardu",
+  "slug": "skardu"
+ },
+ {
+  "name": "Muzaffarabad",
+  "slug": "muzaffarabad"
+ },
+ {
+  "name": "Mirpur",
+  "slug": "mirpur"
+ },
+ {
+  "name": "Balakot",
+  "slug": "balakot"
+ },
+ {
+  "name": "Shogran",
+  "slug": "shogran"
+ },
+ {
+  "name": "Naran",
+  "slug": "naran"
+ }
+]
