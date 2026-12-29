@@ -100,7 +100,7 @@ function StripCards({ items, variant, w, h, action }: { items: StripCard[]; vari
             <Photo src={c.image} w={w} h={h} />
           </div>
           <div className="strip">
-            <Icon name={c.icon} size={variant === 'ind' ? 30 : 34} strokeWidth={c.icon === 'plus' ? 3.2 : 1.8} className={`ico${c.amber ? ' amber' : ''}`} />
+            <Icon name={c.icon} size={variant === 'ind' ? 32 : 38} strokeWidth={c.icon === 'plus' ? 3.2 : 1.8} className={`ico${c.amber ? ' amber' : ''}`} />
             <div className="txt">
               <h3>
                 <Link className="card-link" href={c.href}>{c.title}</Link>
@@ -212,7 +212,7 @@ export function Home({ t }: { t: Dictionary }) {
         <div className="container grid grid-6">
           {entry.map((e, i) => (
             <Link className="card entry" href={e.href} key={e.href}>
-              <Icon name={e.icon} size={50} strokeWidth={1.7} className="ico" />
+              <Icon name={e.icon} size={56} strokeWidth={1.7} className="ico" />
               <h3>{t.entry[i].title}</h3>
               <span className="sub">
                 {t.entry[i].sub} <ChevronRight size={15} className="flip-rtl" aria-hidden="true" />
@@ -335,7 +335,7 @@ export function Home({ t }: { t: Dictionary }) {
           <div className="grid grid-4">
             {tools.map((tool, i) => (
               <Link className="card tool" href={tool.href} key={tool.href}>
-                <Icon name={tool.icon} size={58} strokeWidth={1.6} className="ico" />
+                <Icon name={tool.icon} size={66} strokeWidth={1.6} className="ico" />
                 <h3>{t.tools.items[i].title}</h3>
                 <div className="row">
                   <p className="sub">{t.tools.items[i].sub}</p>

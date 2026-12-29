@@ -14,6 +14,11 @@ export const site = {
    * records exist: sections with no confirmed content then show honest empty states.
    */
   demoContent: process.env.NEXT_PUBLIC_DEMO_CONTENT !== 'false',
+  /**
+   * Public contact address. When set, enquiry forms open the visitor's email app addressed
+   * to it. When empty, forms say plainly that online submissions are not connected.
+   */
+  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || '',
   social: {
     facebook: process.env.NEXT_PUBLIC_SOCIAL_FACEBOOK || '',
     instagram: process.env.NEXT_PUBLIC_SOCIAL_INSTAGRAM || '',
