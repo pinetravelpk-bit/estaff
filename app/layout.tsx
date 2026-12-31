@@ -10,6 +10,7 @@ import {StructuredData,BusinessDetails} from '../components/seo';
 import {getSettings,publicSettings} from '../lib/settings';
 import VisitTracker from '../components/visit-tracker';
 import {SiteSettingsProvider,WhatsAppButton} from '../components/site-settings';
+import AdSense from '../components/adsense';
 import AppShell from '../components/app-shell';
 import './app-shell.css';
 
@@ -29,7 +30,7 @@ export const viewport:Viewport={width:'device-width',initialScale:1,viewportFit:
 
 export default function RootLayout({children}:{children:React.ReactNode}){
   for(const f of ['manrope-800','dm-sans-400'])preload('/fonts/'+f+'.woff2',{as:'font',type:'font/woff2',crossOrigin:'anonymous'});
-  return <html lang="en-PK"><body><SiteSettingsProvider value={publicSettings()}>
+  return <html lang="en-PK"><body><AdSense/><SiteSettingsProvider value={publicSettings()}>
     <MotionLayer/><a className="skip-link" href="#main-content">Skip to content</a>
     <div id="main-content" tabIndex={-1}>{children}</div>
     <div className="container site-only"><BusinessDetails/></div>
