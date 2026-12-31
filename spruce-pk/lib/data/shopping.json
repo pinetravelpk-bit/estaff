@@ -1,0 +1,422 @@
+[
+ {
+  "label": "Mobiles & Tablets",
+  "slug": "mobiles-and-tablets",
+  "compare": "Brand, model, storage/specs, warranty",
+  "subs": [
+   {
+    "label": "Smartphones",
+    "slug": "smartphones"
+   },
+   {
+    "label": "Tablets",
+    "slug": "tablets"
+   },
+   {
+    "label": "Smartwatches",
+    "slug": "smartwatches"
+   },
+   {
+    "label": "Chargers",
+    "slug": "chargers"
+   },
+   {
+    "label": "Cases",
+    "slug": "cases"
+   },
+   {
+    "label": "Power banks",
+    "slug": "power-banks"
+   }
+  ]
+ },
+ {
+  "label": "Computers",
+  "slug": "computers",
+  "compare": "Brand, model, storage/specs, warranty",
+  "subs": [
+   {
+    "label": "Laptops",
+    "slug": "laptops"
+   },
+   {
+    "label": "Desktops",
+    "slug": "desktops"
+   },
+   {
+    "label": "Monitors",
+    "slug": "monitors"
+   },
+   {
+    "label": "Printers",
+    "slug": "printers"
+   },
+   {
+    "label": "Networking",
+    "slug": "networking"
+   },
+   {
+    "label": "Accessories",
+    "slug": "accessories"
+   }
+  ]
+ },
+ {
+  "label": "Electronics",
+  "slug": "electronics",
+  "compare": "Brand, model, storage/specs, warranty",
+  "subs": [
+   {
+    "label": "Televisions",
+    "slug": "televisions"
+   },
+   {
+    "label": "Cameras",
+    "slug": "cameras"
+   },
+   {
+    "label": "Headphones",
+    "slug": "headphones"
+   },
+   {
+    "label": "Speakers",
+    "slug": "speakers"
+   },
+   {
+    "label": "Gaming",
+    "slug": "gaming"
+   },
+   {
+    "label": "Smart devices",
+    "slug": "smart-devices"
+   }
+  ]
+ },
+ {
+  "label": "Fashion",
+  "slug": "fashion",
+  "compare": "Brand, dimensions/variant, unit, price, warranty",
+  "subs": [
+   {
+    "label": "Men's clothing",
+    "slug": "men-s-clothing"
+   },
+   {
+    "label": "Women's clothing",
+    "slug": "women-s-clothing"
+   },
+   {
+    "label": "Kids' clothing",
+    "slug": "kids-clothing"
+   },
+   {
+    "label": "Footwear",
+    "slug": "footwear"
+   },
+   {
+    "label": "Bags",
+    "slug": "bags"
+   },
+   {
+    "label": "Accessories",
+    "slug": "accessories"
+   }
+  ]
+ },
+ {
+  "label": "Home Appliances",
+  "slug": "home-appliances",
+  "compare": "Brand, dimensions/variant, unit, price, warranty",
+  "subs": [
+   {
+    "label": "ACs",
+    "slug": "acs"
+   },
+   {
+    "label": "Refrigerators",
+    "slug": "refrigerators"
+   },
+   {
+    "label": "Washing machines",
+    "slug": "washing-machines"
+   },
+   {
+    "label": "Ovens",
+    "slug": "ovens"
+   },
+   {
+    "label": "Fans",
+    "slug": "fans"
+   },
+   {
+    "label": "Small appliances",
+    "slug": "small-appliances"
+   }
+  ]
+ },
+ {
+  "label": "Home & Living",
+  "slug": "home-and-living",
+  "compare": "Brand, dimensions/variant, unit, price, warranty",
+  "subs": [
+   {
+    "label": "Furniture",
+    "slug": "furniture"
+   },
+   {
+    "label": "Beds",
+    "slug": "beds"
+   },
+   {
+    "label": "Sofas",
+    "slug": "sofas"
+   },
+   {
+    "label": "Lighting",
+    "slug": "lighting"
+   },
+   {
+    "label": "Home decor",
+    "slug": "home-decor"
+   },
+   {
+    "label": "Kitchenware",
+    "slug": "kitchenware"
+   },
+   {
+    "label": "Bathroom fittings",
+    "slug": "bathroom-fittings"
+   }
+  ]
+ },
+ {
+  "label": "Beauty",
+  "slug": "beauty",
+  "compare": "Brand, dimensions/variant, unit, price, warranty",
+  "subs": [
+   {
+    "label": "Skincare",
+    "slug": "skincare"
+   },
+   {
+    "label": "Cosmetics",
+    "slug": "cosmetics"
+   },
+   {
+    "label": "Perfumes",
+    "slug": "perfumes"
+   },
+   {
+    "label": "Haircare",
+    "slug": "haircare"
+   },
+   {
+    "label": "Grooming",
+    "slug": "grooming"
+   }
+  ]
+ },
+ {
+  "label": "Grocery",
+  "slug": "grocery",
+  "compare": "Brand, dimensions/variant, unit, price, warranty",
+  "subs": [
+   {
+    "label": "Packaged food",
+    "slug": "packaged-food"
+   },
+   {
+    "label": "Beverages",
+    "slug": "beverages"
+   },
+   {
+    "label": "Household essentials",
+    "slug": "household-essentials"
+   }
+  ]
+ },
+ {
+  "label": "Baby & Kids",
+  "slug": "baby-and-kids",
+  "compare": "Brand, dimensions/variant, unit, price, warranty",
+  "subs": [
+   {
+    "label": "Toys",
+    "slug": "toys"
+   },
+   {
+    "label": "Baby essentials",
+    "slug": "baby-essentials"
+   },
+   {
+    "label": "School supplies",
+    "slug": "school-supplies"
+   }
+  ]
+ },
+ {
+  "label": "Sports",
+  "slug": "sports",
+  "compare": "Brand, dimensions/variant, unit, price, warranty",
+  "subs": [
+   {
+    "label": "Fitness equipment",
+    "slug": "fitness-equipment"
+   },
+   {
+    "label": "Sports goods",
+    "slug": "sports-goods"
+   },
+   {
+    "label": "Outdoor gear",
+    "slug": "outdoor-gear"
+   }
+  ]
+ },
+ {
+  "label": "Automotive",
+  "slug": "automotive",
+  "compare": "Brand, dimensions/variant, unit, price, warranty",
+  "subs": [
+   {
+    "label": "Car accessories",
+    "slug": "car-accessories"
+   },
+   {
+    "label": "Auto parts",
+    "slug": "auto-parts"
+   },
+   {
+    "label": "Tyres",
+    "slug": "tyres"
+   },
+   {
+    "label": "Batteries",
+    "slug": "batteries"
+   }
+  ]
+ },
+ {
+  "label": "Solar & Energy",
+  "slug": "solar-and-energy",
+  "compare": "Capacity, efficiency, warranty, certification",
+  "subs": [
+   {
+    "label": "Panels",
+    "slug": "panels"
+   },
+   {
+    "label": "Inverters",
+    "slug": "inverters"
+   },
+   {
+    "label": "Batteries",
+    "slug": "batteries"
+   },
+   {
+    "label": "Generators",
+    "slug": "generators"
+   },
+   {
+    "label": "Wiring",
+    "slug": "wiring"
+   }
+  ]
+ },
+ {
+  "label": "Construction",
+  "slug": "construction",
+  "compare": "Grade, unit, pack size, brand, location",
+  "subs": [
+   {
+    "label": "Cement",
+    "slug": "cement"
+   },
+   {
+    "label": "Steel",
+    "slug": "steel"
+   },
+   {
+    "label": "Bricks",
+    "slug": "bricks"
+   },
+   {
+    "label": "Tiles",
+    "slug": "tiles"
+   },
+   {
+    "label": "Paint",
+    "slug": "paint"
+   },
+   {
+    "label": "Tools",
+    "slug": "tools"
+   },
+   {
+    "label": "Hardware",
+    "slug": "hardware"
+   },
+   {
+    "label": "Sanitary",
+    "slug": "sanitary"
+   }
+  ]
+ },
+ {
+  "label": "Books & Stationery",
+  "slug": "books-and-stationery",
+  "compare": "Brand, dimensions/variant, unit, price, warranty",
+  "subs": [
+   {
+    "label": "Books",
+    "slug": "books"
+   },
+   {
+    "label": "Office supplies",
+    "slug": "office-supplies"
+   },
+   {
+    "label": "Learning supplies",
+    "slug": "learning-supplies"
+   }
+  ]
+ },
+ {
+  "label": "Garden & Outdoor",
+  "slug": "garden-and-outdoor",
+  "compare": "Brand, dimensions/variant, unit, price, warranty",
+  "subs": [
+   {
+    "label": "Plants",
+    "slug": "plants"
+   },
+   {
+    "label": "Gardening tools",
+    "slug": "gardening-tools"
+   },
+   {
+    "label": "Outdoor furniture",
+    "slug": "outdoor-furniture"
+   }
+  ]
+ },
+ {
+  "label": "Pets",
+  "slug": "pets",
+  "compare": "Brand, dimensions/variant, unit, price, warranty",
+  "subs": [
+   {
+    "label": "Pet food",
+    "slug": "pet-food"
+   },
+   {
+    "label": "Accessories",
+    "slug": "accessories"
+   },
+   {
+    "label": "Grooming",
+    "slug": "grooming"
+   }
+  ]
+ }
+]

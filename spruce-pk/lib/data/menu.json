@@ -1,0 +1,1558 @@
+[
+ {
+  "label": "Construction",
+  "slug": "construction",
+  "groups": [
+   {
+    "label": "Construction services",
+    "slug": "construction-services",
+    "items": [
+     {
+      "label": "Builders & contractors",
+      "slug": "builders-and-contractors",
+      "draft": "/construction/construction-services/builders-and-contractors"
+     },
+     {
+      "label": "Grey structure",
+      "slug": "grey-structure",
+      "draft": "/construction/construction-services/grey-structure"
+     },
+     {
+      "label": "Turnkey construction",
+      "slug": "turnkey-construction",
+      "draft": "/construction/construction-services/turnkey-construction"
+     },
+     {
+      "label": "Renovation",
+      "slug": "renovation",
+      "draft": "/construction/construction-services/renovation"
+     },
+     {
+      "label": "Civil engineering",
+      "slug": "civil-engineering",
+      "draft": "/construction/construction-services/civil-engineering"
+     },
+     {
+      "label": "Commercial construction",
+      "slug": "commercial-construction",
+      "draft": "/construction/construction-services/commercial-construction"
+     }
+    ]
+   },
+   {
+    "label": "House plans",
+    "slug": "house-plans",
+    "items": [
+     {
+      "label": "3 Marla",
+      "slug": "3-marla",
+      "draft": "/construction/house-plans/3-marla"
+     },
+     {
+      "label": "5 Marla",
+      "slug": "5-marla",
+      "draft": "/construction/house-plans/5-marla"
+     },
+     {
+      "label": "10 Marla",
+      "slug": "10-marla",
+      "draft": "/construction/house-plans/10-marla"
+     },
+     {
+      "label": "1 Kanal",
+      "slug": "1-kanal",
+      "draft": "/construction/house-plans/1-kanal"
+     },
+     {
+      "label": "2 Kanal",
+      "slug": "2-kanal",
+      "draft": "/construction/house-plans/2-kanal"
+     },
+     {
+      "label": "Front elevations",
+      "slug": "front-elevations",
+      "draft": "/construction/house-plans/front-elevations"
+     },
+     {
+      "label": "3D designs",
+      "slug": "3d-designs",
+      "draft": "/construction/house-plans/3d-designs"
+     },
+     {
+      "label": "Floor plans",
+      "slug": "floor-plans",
+      "draft": "/construction/house-plans/floor-plans"
+     }
+    ]
+   },
+   {
+    "label": "Interior & exterior",
+    "slug": "interior-and-exterior",
+    "items": [
+     {
+      "label": "Kitchen",
+      "slug": "kitchen",
+      "draft": "/construction/interior-and-exterior/kitchen"
+     },
+     {
+      "label": "Bedroom",
+      "slug": "bedroom",
+      "draft": "/construction/interior-and-exterior/bedroom"
+     },
+     {
+      "label": "Living room",
+      "slug": "living-room",
+      "draft": "/construction/interior-and-exterior/living-room"
+     },
+     {
+      "label": "Bathroom",
+      "slug": "bathroom",
+      "draft": "/construction/interior-and-exterior/bathroom"
+     },
+     {
+      "label": "Outdoor landscaping",
+      "slug": "outdoor-landscaping",
+      "draft": "/construction/interior-and-exterior/outdoor-landscaping"
+     },
+     {
+      "label": "Office interiors",
+      "slug": "office-interiors",
+      "draft": "/construction/interior-and-exterior/office-interiors"
+     },
+     {
+      "label": "False ceiling",
+      "slug": "false-ceiling",
+      "draft": "/construction/interior-and-exterior/false-ceiling"
+     }
+    ]
+   },
+   {
+    "label": "Project management",
+    "slug": "project-management",
+    "items": [
+     {
+      "label": "My projects",
+      "slug": "my-projects",
+      "draft": "/construction/project-management/my-projects"
+     },
+     {
+      "label": "Budget planner",
+      "slug": "budget-planner",
+      "draft": "/construction/project-management/budget-planner"
+     },
+     {
+      "label": "BOQ",
+      "slug": "boq",
+      "draft": "/construction/project-management/boq"
+     },
+     {
+      "label": "Material tracking",
+      "slug": "material-tracking",
+      "draft": "/construction/project-management/material-tracking"
+     },
+     {
+      "label": "Labour attendance",
+      "slug": "labour-attendance",
+      "draft": "/construction/project-management/labour-attendance"
+     },
+     {
+      "label": "Expenses",
+      "slug": "expenses",
+      "draft": "/construction/project-management/expenses"
+     },
+     {
+      "label": "Request quote",
+      "slug": "request-quote",
+      "draft": "/construction/project-management/request-quote"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "label": "Calculators",
+  "slug": "calculators",
+  "groups": [
+   {
+    "label": "Construction",
+    "slug": "construction",
+    "items": [
+     {
+      "label": "Construction cost",
+      "slug": "construction-cost",
+      "draft": "/calculators/construction/construction-cost"
+     },
+     {
+      "label": "Grey structure",
+      "slug": "grey-structure",
+      "draft": "/calculators/construction/grey-structure"
+     },
+     {
+      "label": "Concrete volume",
+      "slug": "concrete-volume",
+      "draft": "/calculators/construction/concrete-volume"
+     },
+     {
+      "label": "Brick",
+      "slug": "brick",
+      "draft": "/calculators/construction/brick"
+     },
+     {
+      "label": "Cement",
+      "slug": "cement",
+      "draft": "/calculators/construction/cement"
+     },
+     {
+      "label": "Steel",
+      "slug": "steel",
+      "draft": "/calculators/construction/steel"
+     },
+     {
+      "label": "Sand",
+      "slug": "sand",
+      "draft": "/calculators/construction/sand"
+     },
+     {
+      "label": "Gravel",
+      "slug": "gravel",
+      "draft": "/calculators/construction/gravel"
+     },
+     {
+      "label": "Labour",
+      "slug": "labour",
+      "draft": "/calculators/construction/labour"
+     }
+    ]
+   },
+   {
+    "label": "Finishing",
+    "slug": "finishing",
+    "items": [
+     {
+      "label": "Paint",
+      "slug": "paint",
+      "draft": "/calculators/finishing/paint"
+     },
+     {
+      "label": "Tiles",
+      "slug": "tiles",
+      "draft": "/calculators/finishing/tiles"
+     },
+     {
+      "label": "Flooring",
+      "slug": "flooring",
+      "draft": "/calculators/finishing/flooring"
+     },
+     {
+      "label": "Wallpaper",
+      "slug": "wallpaper",
+      "draft": "/calculators/finishing/wallpaper"
+     },
+     {
+      "label": "Plaster",
+      "slug": "plaster",
+      "draft": "/calculators/finishing/plaster"
+     },
+     {
+      "label": "False ceiling",
+      "slug": "false-ceiling",
+      "draft": "/calculators/finishing/false-ceiling"
+     },
+     {
+      "label": "Renovation",
+      "slug": "renovation",
+      "draft": "/calculators/finishing/renovation"
+     }
+    ]
+   },
+   {
+    "label": "Energy",
+    "slug": "energy",
+    "items": [
+     {
+      "label": "Solar size",
+      "slug": "solar-size",
+      "draft": "/calculators/energy/solar-size"
+     },
+     {
+      "label": "Solar savings",
+      "slug": "solar-savings",
+      "draft": "/calculators/energy/solar-savings"
+     },
+     {
+      "label": "Electricity bill",
+      "slug": "electricity-bill",
+      "draft": "/calculators/energy/electricity-bill"
+     },
+     {
+      "label": "Battery backup",
+      "slug": "battery-backup",
+      "draft": "/calculators/energy/battery-backup"
+     },
+     {
+      "label": "AC size",
+      "slug": "ac-size",
+      "draft": "/calculators/energy/ac-size"
+     },
+     {
+      "label": "Generator size",
+      "slug": "generator-size",
+      "draft": "/calculators/energy/generator-size"
+     }
+    ]
+   },
+   {
+    "label": "Land & finance",
+    "slug": "land-and-finance",
+    "items": [
+     {
+      "label": "Marla",
+      "slug": "marla",
+      "draft": "/calculators/land-and-finance/marla"
+     },
+     {
+      "label": "Kanal",
+      "slug": "kanal",
+      "draft": "/calculators/land-and-finance/kanal"
+     },
+     {
+      "label": "Square feet",
+      "slug": "square-feet",
+      "draft": "/calculators/land-and-finance/square-feet"
+     },
+     {
+      "label": "Square yard",
+      "slug": "square-yard",
+      "draft": "/calculators/land-and-finance/square-yard"
+     },
+     {
+      "label": "Home loan",
+      "slug": "home-loan",
+      "draft": "/calculators/land-and-finance/home-loan"
+     },
+     {
+      "label": "Installment",
+      "slug": "installment",
+      "draft": "/calculators/land-and-finance/installment"
+     },
+     {
+      "label": "Property cost",
+      "slug": "property-cost",
+      "draft": "/calculators/land-and-finance/property-cost"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "label": "Market Rates",
+  "slug": "market-rates",
+  "groups": [
+   {
+    "label": "Building materials",
+    "slug": "building-materials",
+    "items": [
+     {
+      "label": "Cement",
+      "slug": "cement",
+      "draft": "/rates/building-materials/cement"
+     },
+     {
+      "label": "Steel",
+      "slug": "steel",
+      "draft": "/rates/building-materials/steel"
+     },
+     {
+      "label": "Bricks",
+      "slug": "bricks",
+      "draft": "/rates/building-materials/bricks"
+     },
+     {
+      "label": "Sand",
+      "slug": "sand",
+      "draft": "/rates/building-materials/sand"
+     },
+     {
+      "label": "Crush",
+      "slug": "crush",
+      "draft": "/rates/building-materials/crush"
+     },
+     {
+      "label": "Concrete",
+      "slug": "concrete",
+      "draft": "/rates/building-materials/concrete"
+     },
+     {
+      "label": "Tiles",
+      "slug": "tiles",
+      "draft": "/rates/building-materials/tiles"
+     },
+     {
+      "label": "Paint",
+      "slug": "paint",
+      "draft": "/rates/building-materials/paint"
+     },
+     {
+      "label": "Marble",
+      "slug": "marble",
+      "draft": "/rates/building-materials/marble"
+     },
+     {
+      "label": "Wood",
+      "slug": "wood",
+      "draft": "/rates/building-materials/wood"
+     },
+     {
+      "label": "Glass",
+      "slug": "glass",
+      "draft": "/rates/building-materials/glass"
+     },
+     {
+      "label": "Sanitary",
+      "slug": "sanitary",
+      "draft": "/rates/building-materials/sanitary"
+     }
+    ]
+   },
+   {
+    "label": "Energy & labour",
+    "slug": "energy-and-labour",
+    "items": [
+     {
+      "label": "Solar panels",
+      "slug": "solar-panels",
+      "draft": "/rates/energy-and-labour/solar-panels"
+     },
+     {
+      "label": "Inverters",
+      "slug": "inverters",
+      "draft": "/rates/energy-and-labour/inverters"
+     },
+     {
+      "label": "Batteries",
+      "slug": "batteries",
+      "draft": "/rates/energy-and-labour/batteries"
+     },
+     {
+      "label": "Wiring",
+      "slug": "wiring",
+      "draft": "/rates/energy-and-labour/wiring"
+     },
+     {
+      "label": "Generators",
+      "slug": "generators",
+      "draft": "/rates/energy-and-labour/generators"
+     },
+     {
+      "label": "ACs",
+      "slug": "acs",
+      "draft": "/rates/energy-and-labour/acs"
+     },
+     {
+      "label": "Mason",
+      "slug": "mason",
+      "draft": "/rates/energy-and-labour/mason"
+     },
+     {
+      "label": "Electrician",
+      "slug": "electrician",
+      "draft": "/rates/energy-and-labour/electrician"
+     },
+     {
+      "label": "Plumber",
+      "slug": "plumber",
+      "draft": "/rates/energy-and-labour/plumber"
+     },
+     {
+      "label": "Painter",
+      "slug": "painter",
+      "draft": "/rates/energy-and-labour/painter"
+     },
+     {
+      "label": "Carpenter",
+      "slug": "carpenter",
+      "draft": "/rates/energy-and-labour/carpenter"
+     }
+    ]
+   },
+   {
+    "label": "Locations",
+    "slug": "locations",
+    "items": [
+     {
+      "label": "Islamabad",
+      "slug": "islamabad",
+      "draft": "/rates/locations/islamabad"
+     },
+     {
+      "label": "Rawalpindi",
+      "slug": "rawalpindi",
+      "draft": "/rates/locations/rawalpindi"
+     },
+     {
+      "label": "Lahore",
+      "slug": "lahore",
+      "draft": "/rates/locations/lahore"
+     },
+     {
+      "label": "Karachi",
+      "slug": "karachi",
+      "draft": "/rates/locations/karachi"
+     },
+     {
+      "label": "Faisalabad",
+      "slug": "faisalabad",
+      "draft": "/rates/locations/faisalabad"
+     },
+     {
+      "label": "Multan",
+      "slug": "multan",
+      "draft": "/rates/locations/multan"
+     },
+     {
+      "label": "Peshawar",
+      "slug": "peshawar",
+      "draft": "/rates/locations/peshawar"
+     },
+     {
+      "label": "Quetta",
+      "slug": "quetta",
+      "draft": "/rates/locations/quetta"
+     },
+     {
+      "label": "All cities",
+      "slug": "all-cities",
+      "draft": "/rates/locations/all-cities"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "label": "Property",
+  "slug": "property",
+  "groups": [
+   {
+    "label": "For sale",
+    "slug": "for-sale",
+    "items": [
+     {
+      "label": "Houses",
+      "slug": "houses",
+      "draft": "/property/for-sale/houses"
+     },
+     {
+      "label": "Plots",
+      "slug": "plots",
+      "draft": "/property/for-sale/plots"
+     },
+     {
+      "label": "Apartments",
+      "slug": "apartments",
+      "draft": "/property/for-sale/apartments"
+     },
+     {
+      "label": "Commercial properties",
+      "slug": "commercial-properties",
+      "draft": "/property/for-sale/commercial-properties"
+     },
+     {
+      "label": "Farmhouses",
+      "slug": "farmhouses",
+      "draft": "/property/for-sale/farmhouses"
+     },
+     {
+      "label": "Agricultural land",
+      "slug": "agricultural-land",
+      "draft": "/property/for-sale/agricultural-land"
+     },
+     {
+      "label": "Shops",
+      "slug": "shops",
+      "draft": "/property/for-sale/shops"
+     }
+    ]
+   },
+   {
+    "label": "For rent",
+    "slug": "for-rent",
+    "items": [
+     {
+      "label": "Houses",
+      "slug": "houses",
+      "draft": "/property/for-rent/houses"
+     },
+     {
+      "label": "Apartments",
+      "slug": "apartments",
+      "draft": "/property/for-rent/apartments"
+     },
+     {
+      "label": "Rooms",
+      "slug": "rooms",
+      "draft": "/property/for-rent/rooms"
+     },
+     {
+      "label": "Offices",
+      "slug": "offices",
+      "draft": "/property/for-rent/offices"
+     },
+     {
+      "label": "Shops",
+      "slug": "shops",
+      "draft": "/property/for-rent/shops"
+     },
+     {
+      "label": "Warehouses",
+      "slug": "warehouses",
+      "draft": "/property/for-rent/warehouses"
+     },
+     {
+      "label": "Furnished homes",
+      "slug": "furnished-homes",
+      "draft": "/property/for-rent/furnished-homes"
+     }
+    ]
+   },
+   {
+    "label": "Projects & services",
+    "slug": "projects-and-services",
+    "items": [
+     {
+      "label": "Housing societies",
+      "slug": "housing-societies",
+      "draft": "/property/projects-and-services/housing-societies"
+     },
+     {
+      "label": "New developments",
+      "slug": "new-developments",
+      "draft": "/property/projects-and-services/new-developments"
+     },
+     {
+      "label": "Commercial projects",
+      "slug": "commercial-projects",
+      "draft": "/property/projects-and-services/commercial-projects"
+     },
+     {
+      "label": "Agents",
+      "slug": "agents",
+      "draft": "/property/projects-and-services/agents"
+     },
+     {
+      "label": "Post property",
+      "slug": "post-property",
+      "draft": "/property/projects-and-services/post-property"
+     },
+     {
+      "label": "Post requirement",
+      "slug": "post-requirement",
+      "draft": "/property/projects-and-services/post-requirement"
+     },
+     {
+      "label": "Compare properties",
+      "slug": "compare-properties",
+      "draft": "/property/projects-and-services/compare-properties"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "label": "Companies",
+  "slug": "companies",
+  "groups": [
+   {
+    "label": "Business & tech",
+    "slug": "business-and-tech",
+    "items": [
+     {
+      "label": "Software & IT",
+      "slug": "software-and-it",
+      "draft": "/companies/business-and-tech/software-and-it"
+     },
+     {
+      "label": "AI & SaaS",
+      "slug": "ai-and-saas",
+      "draft": "/companies/business-and-tech/ai-and-saas"
+     },
+     {
+      "label": "Digital marketing",
+      "slug": "digital-marketing",
+      "draft": "/companies/business-and-tech/digital-marketing"
+     },
+     {
+      "label": "Telecom",
+      "slug": "telecom",
+      "draft": "/companies/business-and-tech/telecom"
+     },
+     {
+      "label": "Media",
+      "slug": "media",
+      "draft": "/companies/business-and-tech/media"
+     },
+     {
+      "label": "E-commerce",
+      "slug": "e-commerce",
+      "draft": "/companies/business-and-tech/e-commerce"
+     },
+     {
+      "label": "Accounting",
+      "slug": "accounting",
+      "draft": "/companies/business-and-tech/accounting"
+     },
+     {
+      "label": "Recruitment",
+      "slug": "recruitment",
+      "draft": "/companies/business-and-tech/recruitment"
+     }
+    ]
+   },
+   {
+    "label": "Travel & health",
+    "slug": "travel-and-health",
+    "items": [
+     {
+      "label": "Travel agencies",
+      "slug": "travel-agencies",
+      "draft": "/companies/travel-and-health/travel-agencies"
+     },
+     {
+      "label": "Tour operators",
+      "slug": "tour-operators",
+      "draft": "/companies/travel-and-health/tour-operators"
+     },
+     {
+      "label": "Hotels & resorts",
+      "slug": "hotels-and-resorts",
+      "draft": "/companies/travel-and-health/hotels-and-resorts"
+     },
+     {
+      "label": "Guest houses",
+      "slug": "guest-houses",
+      "draft": "/companies/travel-and-health/guest-houses"
+     },
+     {
+      "label": "Restaurants",
+      "slug": "restaurants",
+      "draft": "/companies/travel-and-health/restaurants"
+     },
+     {
+      "label": "Hospitals",
+      "slug": "hospitals",
+      "draft": "/companies/travel-and-health/hospitals"
+     },
+     {
+      "label": "Medical clinics",
+      "slug": "medical-clinics",
+      "draft": "/companies/travel-and-health/medical-clinics"
+     },
+     {
+      "label": "Dental clinics",
+      "slug": "dental-clinics",
+      "draft": "/companies/travel-and-health/dental-clinics"
+     },
+     {
+      "label": "Labs",
+      "slug": "labs",
+      "draft": "/companies/travel-and-health/labs"
+     },
+     {
+      "label": "Pharmaceuticals",
+      "slug": "pharmaceuticals",
+      "draft": "/companies/travel-and-health/pharmaceuticals"
+     }
+    ]
+   },
+   {
+    "label": "Industrial",
+    "slug": "industrial",
+    "items": [
+     {
+      "label": "Oil & gas",
+      "slug": "oil-and-gas",
+      "draft": "/companies/industrial/oil-and-gas"
+     },
+     {
+      "label": "Energy",
+      "slug": "energy",
+      "draft": "/companies/industrial/energy"
+     },
+     {
+      "label": "Solar",
+      "slug": "solar",
+      "draft": "/companies/industrial/solar"
+     },
+     {
+      "label": "Manufacturers",
+      "slug": "manufacturers",
+      "draft": "/companies/industrial/manufacturers"
+     },
+     {
+      "label": "Textile",
+      "slug": "textile",
+      "draft": "/companies/industrial/textile"
+     },
+     {
+      "label": "Mining",
+      "slug": "mining",
+      "draft": "/companies/industrial/mining"
+     },
+     {
+      "label": "Chemicals",
+      "slug": "chemicals",
+      "draft": "/companies/industrial/chemicals"
+     },
+     {
+      "label": "Construction",
+      "slug": "construction",
+      "draft": "/companies/industrial/construction"
+     },
+     {
+      "label": "Real estate",
+      "slug": "real-estate",
+      "draft": "/companies/industrial/real-estate"
+     },
+     {
+      "label": "Import & export",
+      "slug": "import-and-export",
+      "draft": "/companies/industrial/import-and-export"
+     }
+    ]
+   },
+   {
+    "label": "All industries",
+    "slug": "all-industries",
+    "items": [
+     {
+      "label": "Education",
+      "slug": "education",
+      "draft": "/companies/all-industries/education"
+     },
+     {
+      "label": "Finance",
+      "slug": "finance",
+      "draft": "/companies/all-industries/finance"
+     },
+     {
+      "label": "Logistics",
+      "slug": "logistics",
+      "draft": "/companies/all-industries/logistics"
+     },
+     {
+      "label": "Retail",
+      "slug": "retail",
+      "draft": "/companies/all-industries/retail"
+     },
+     {
+      "label": "Agriculture",
+      "slug": "agriculture",
+      "draft": "/companies/all-industries/agriculture"
+     },
+     {
+      "label": "Automotive",
+      "slug": "automotive",
+      "draft": "/companies/all-industries/automotive"
+     },
+     {
+      "label": "Professional services",
+      "slug": "professional-services",
+      "draft": "/companies/all-industries/professional-services"
+     },
+     {
+      "label": "NGOs",
+      "slug": "ngos",
+      "draft": "/companies/all-industries/ngos"
+     },
+     {
+      "label": "All industries",
+      "slug": "all-industries",
+      "draft": "/companies/all-industries/all-industries"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "label": "Shopping",
+  "slug": "shopping",
+  "groups": [
+   {
+    "label": "Tech & fashion",
+    "slug": "tech-and-fashion",
+    "items": [
+     {
+      "label": "Mobiles",
+      "slug": "mobiles",
+      "draft": "/shopping/tech-and-fashion/mobiles"
+     },
+     {
+      "label": "Tablets",
+      "slug": "tablets",
+      "draft": "/shopping/tech-and-fashion/tablets"
+     },
+     {
+      "label": "Laptops",
+      "slug": "laptops",
+      "draft": "/shopping/tech-and-fashion/laptops"
+     },
+     {
+      "label": "Computers",
+      "slug": "computers",
+      "draft": "/shopping/tech-and-fashion/computers"
+     },
+     {
+      "label": "Electronics",
+      "slug": "electronics",
+      "draft": "/shopping/tech-and-fashion/electronics"
+     },
+     {
+      "label": "Gaming",
+      "slug": "gaming",
+      "draft": "/shopping/tech-and-fashion/gaming"
+     },
+     {
+      "label": "Men's wear",
+      "slug": "men-s-wear",
+      "draft": "/shopping/tech-and-fashion/men-s-wear"
+     },
+     {
+      "label": "Women's wear",
+      "slug": "women-s-wear",
+      "draft": "/shopping/tech-and-fashion/women-s-wear"
+     },
+     {
+      "label": "Kids' wear",
+      "slug": "kids-wear",
+      "draft": "/shopping/tech-and-fashion/kids-wear"
+     },
+     {
+      "label": "Footwear",
+      "slug": "footwear",
+      "draft": "/shopping/tech-and-fashion/footwear"
+     }
+    ]
+   },
+   {
+    "label": "Home & lifestyle",
+    "slug": "home-and-lifestyle",
+    "items": [
+     {
+      "label": "Appliances",
+      "slug": "appliances",
+      "draft": "/shopping/home-and-lifestyle/appliances"
+     },
+     {
+      "label": "Furniture",
+      "slug": "furniture",
+      "draft": "/shopping/home-and-lifestyle/furniture"
+     },
+     {
+      "label": "Home decor",
+      "slug": "home-decor",
+      "draft": "/shopping/home-and-lifestyle/home-decor"
+     },
+     {
+      "label": "Lighting",
+      "slug": "lighting",
+      "draft": "/shopping/home-and-lifestyle/lighting"
+     },
+     {
+      "label": "Kitchen",
+      "slug": "kitchen",
+      "draft": "/shopping/home-and-lifestyle/kitchen"
+     },
+     {
+      "label": "Beauty",
+      "slug": "beauty",
+      "draft": "/shopping/home-and-lifestyle/beauty"
+     },
+     {
+      "label": "Personal care",
+      "slug": "personal-care",
+      "draft": "/shopping/home-and-lifestyle/personal-care"
+     },
+     {
+      "label": "Grocery",
+      "slug": "grocery",
+      "draft": "/shopping/home-and-lifestyle/grocery"
+     },
+     {
+      "label": "Baby",
+      "slug": "baby",
+      "draft": "/shopping/home-and-lifestyle/baby"
+     },
+     {
+      "label": "Pets",
+      "slug": "pets",
+      "draft": "/shopping/home-and-lifestyle/pets"
+     },
+     {
+      "label": "Sports",
+      "slug": "sports",
+      "draft": "/shopping/home-and-lifestyle/sports"
+     },
+     {
+      "label": "Books",
+      "slug": "books",
+      "draft": "/shopping/home-and-lifestyle/books"
+     }
+    ]
+   },
+   {
+    "label": "Industrial & specialist",
+    "slug": "industrial-and-specialist",
+    "items": [
+     {
+      "label": "Automotive",
+      "slug": "automotive",
+      "draft": "/shopping/industrial-and-specialist/automotive"
+     },
+     {
+      "label": "Solar",
+      "slug": "solar",
+      "draft": "/shopping/industrial-and-specialist/solar"
+     },
+     {
+      "label": "Construction",
+      "slug": "construction",
+      "draft": "/shopping/industrial-and-specialist/construction"
+     },
+     {
+      "label": "Hardware",
+      "slug": "hardware",
+      "draft": "/shopping/industrial-and-specialist/hardware"
+     },
+     {
+      "label": "Garden",
+      "slug": "garden",
+      "draft": "/shopping/industrial-and-specialist/garden"
+     },
+     {
+      "label": "Tools",
+      "slug": "tools",
+      "draft": "/shopping/industrial-and-specialist/tools"
+     },
+     {
+      "label": "Office equipment",
+      "slug": "office-equipment",
+      "draft": "/shopping/industrial-and-specialist/office-equipment"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "label": "Compare",
+  "slug": "compare",
+  "groups": [
+   {
+    "label": "Compare & track",
+    "slug": "compare-and-track",
+    "items": [
+     {
+      "label": "Product specifications",
+      "slug": "product-specifications",
+      "draft": "/compare/compare-and-track/product-specifications"
+     },
+     {
+      "label": "Seller prices",
+      "slug": "seller-prices",
+      "draft": "/compare/compare-and-track/seller-prices"
+     },
+     {
+      "label": "Price history",
+      "slug": "price-history",
+      "draft": "/compare/compare-and-track/price-history"
+     },
+     {
+      "label": "Price alerts",
+      "slug": "price-alerts",
+      "draft": "/compare/compare-and-track/price-alerts"
+     },
+     {
+      "label": "Solar panels",
+      "slug": "solar-panels",
+      "draft": "/compare/compare-and-track/solar-panels"
+     },
+     {
+      "label": "Phones",
+      "slug": "phones",
+      "draft": "/compare/compare-and-track/phones"
+     },
+     {
+      "label": "Laptops",
+      "slug": "laptops",
+      "draft": "/compare/compare-and-track/laptops"
+     },
+     {
+      "label": "ACs",
+      "slug": "acs",
+      "draft": "/compare/compare-and-track/acs"
+     },
+     {
+      "label": "Hotels",
+      "slug": "hotels",
+      "draft": "/compare/compare-and-track/hotels"
+     },
+     {
+      "label": "Service quotes",
+      "slug": "service-quotes",
+      "draft": "/compare/compare-and-track/service-quotes"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "label": "Reviews",
+  "slug": "reviews",
+  "groups": [
+   {
+    "label": "Ratings & insights",
+    "slug": "ratings-and-insights",
+    "items": [
+     {
+      "label": "Product reviews",
+      "slug": "product-reviews",
+      "draft": "/reviews/ratings-and-insights/product-reviews"
+     },
+     {
+      "label": "Seller reviews",
+      "slug": "seller-reviews",
+      "draft": "/reviews/ratings-and-insights/seller-reviews"
+     },
+     {
+      "label": "Company reviews",
+      "slug": "company-reviews",
+      "draft": "/reviews/ratings-and-insights/company-reviews"
+     },
+     {
+      "label": "Hotel reviews",
+      "slug": "hotel-reviews",
+      "draft": "/reviews/ratings-and-insights/hotel-reviews"
+     },
+     {
+      "label": "Service reviews",
+      "slug": "service-reviews",
+      "draft": "/reviews/ratings-and-insights/service-reviews"
+     },
+     {
+      "label": "Expert reviews",
+      "slug": "expert-reviews",
+      "draft": "/reviews/ratings-and-insights/expert-reviews"
+     },
+     {
+      "label": "Questions & answers",
+      "slug": "questions-and-answers",
+      "draft": "/reviews/ratings-and-insights/questions-and-answers"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "label": "Deals",
+  "slug": "deals",
+  "groups": [
+   {
+    "label": "Offers",
+    "slug": "offers",
+    "items": [
+     {
+      "label": "Today's deals",
+      "slug": "today-s-deals",
+      "draft": "/deals/offers/today-s-deals"
+     },
+     {
+      "label": "Flash sales",
+      "slug": "flash-sales",
+      "draft": "/deals/offers/flash-sales"
+     },
+     {
+      "label": "Coupons",
+      "slug": "coupons",
+      "draft": "/deals/offers/coupons"
+     },
+     {
+      "label": "Brand sales",
+      "slug": "brand-sales",
+      "draft": "/deals/offers/brand-sales"
+     },
+     {
+      "label": "Clearance",
+      "slug": "clearance",
+      "draft": "/deals/offers/clearance"
+     },
+     {
+      "label": "Seasonal offers",
+      "slug": "seasonal-offers",
+      "draft": "/deals/offers/seasonal-offers"
+     },
+     {
+      "label": "Bank discounts",
+      "slug": "bank-discounts",
+      "draft": "/deals/offers/bank-discounts"
+     },
+     {
+      "label": "Hotel offers",
+      "slug": "hotel-offers",
+      "draft": "/deals/offers/hotel-offers"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "label": "B2B",
+  "slug": "b2b",
+  "groups": [
+   {
+    "label": "Trade",
+    "slug": "trade",
+    "items": [
+     {
+      "label": "Wholesale",
+      "slug": "wholesale",
+      "draft": "/b2b/trade/wholesale"
+     },
+     {
+      "label": "Manufacturers",
+      "slug": "manufacturers",
+      "draft": "/b2b/trade/manufacturers"
+     },
+     {
+      "label": "Suppliers",
+      "slug": "suppliers",
+      "draft": "/b2b/trade/suppliers"
+     },
+     {
+      "label": "Distributors",
+      "slug": "distributors",
+      "draft": "/b2b/trade/distributors"
+     },
+     {
+      "label": "RFQs",
+      "slug": "rfqs",
+      "draft": "/b2b/trade/rfqs"
+     },
+     {
+      "label": "Tenders",
+      "slug": "tenders",
+      "draft": "/b2b/trade/tenders"
+     },
+     {
+      "label": "Franchises",
+      "slug": "franchises",
+      "draft": "/b2b/trade/franchises"
+     },
+     {
+      "label": "Business opportunities",
+      "slug": "business-opportunities",
+      "draft": "/b2b/trade/business-opportunities"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "label": "Services",
+  "slug": "services",
+  "groups": [
+   {
+    "label": "Home & building",
+    "slug": "home-and-building",
+    "items": [
+     {
+      "label": "Contractors",
+      "slug": "contractors",
+      "draft": "/services/home-and-building/contractors"
+     },
+     {
+      "label": "Architects",
+      "slug": "architects",
+      "draft": "/services/home-and-building/architects"
+     },
+     {
+      "label": "Electricians",
+      "slug": "electricians",
+      "draft": "/services/home-and-building/electricians"
+     },
+     {
+      "label": "Plumbers",
+      "slug": "plumbers",
+      "draft": "/services/home-and-building/plumbers"
+     },
+     {
+      "label": "Painters",
+      "slug": "painters",
+      "draft": "/services/home-and-building/painters"
+     },
+     {
+      "label": "Carpenters",
+      "slug": "carpenters",
+      "draft": "/services/home-and-building/carpenters"
+     },
+     {
+      "label": "Solar installers",
+      "slug": "solar-installers",
+      "draft": "/services/home-and-building/solar-installers"
+     },
+     {
+      "label": "AC technicians",
+      "slug": "ac-technicians",
+      "draft": "/services/home-and-building/ac-technicians"
+     },
+     {
+      "label": "Pest control",
+      "slug": "pest-control",
+      "draft": "/services/home-and-building/pest-control"
+     },
+     {
+      "label": "Cleaning",
+      "slug": "cleaning",
+      "draft": "/services/home-and-building/cleaning"
+     }
+    ]
+   },
+   {
+    "label": "Business",
+    "slug": "business",
+    "items": [
+     {
+      "label": "Recruitment",
+      "slug": "recruitment",
+      "draft": "/services/business/recruitment"
+     },
+     {
+      "label": "Software",
+      "slug": "software",
+      "draft": "/services/business/software"
+     },
+     {
+      "label": "Digital marketing",
+      "slug": "digital-marketing",
+      "draft": "/services/business/digital-marketing"
+     },
+     {
+      "label": "Accounting",
+      "slug": "accounting",
+      "draft": "/services/business/accounting"
+     },
+     {
+      "label": "Legal",
+      "slug": "legal",
+      "draft": "/services/business/legal"
+     },
+     {
+      "label": "Travel",
+      "slug": "travel",
+      "draft": "/services/business/travel"
+     },
+     {
+      "label": "Logistics",
+      "slug": "logistics",
+      "draft": "/services/business/logistics"
+     },
+     {
+      "label": "Request a quote",
+      "slug": "request-a-quote",
+      "draft": "/services/business/request-a-quote"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "label": "Classifieds",
+  "slug": "classifieds",
+  "groups": [
+   {
+    "label": "Ads",
+    "slug": "ads",
+    "items": [
+     {
+      "label": "Building materials",
+      "slug": "building-materials",
+      "draft": "/classifieds/ads/building-materials"
+     },
+     {
+      "label": "Machinery",
+      "slug": "machinery",
+      "draft": "/classifieds/ads/machinery"
+     },
+     {
+      "label": "Tools",
+      "slug": "tools",
+      "draft": "/classifieds/ads/tools"
+     },
+     {
+      "label": "Furniture",
+      "slug": "furniture",
+      "draft": "/classifieds/ads/furniture"
+     },
+     {
+      "label": "Appliances",
+      "slug": "appliances",
+      "draft": "/classifieds/ads/appliances"
+     },
+     {
+      "label": "Solar equipment",
+      "slug": "solar-equipment",
+      "draft": "/classifieds/ads/solar-equipment"
+     },
+     {
+      "label": "Office equipment",
+      "slug": "office-equipment",
+      "draft": "/classifieds/ads/office-equipment"
+     },
+     {
+      "label": "Businesses for sale",
+      "slug": "businesses-for-sale",
+      "draft": "/classifieds/ads/businesses-for-sale"
+     },
+     {
+      "label": "Post ad",
+      "slug": "post-ad",
+      "draft": "/classifieds/ads/post-ad"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "label": "Jobs",
+  "slug": "jobs",
+  "groups": [
+   {
+    "label": "Careers",
+    "slug": "careers",
+    "items": [
+     {
+      "label": "Browse jobs",
+      "slug": "browse-jobs",
+      "draft": "/jobs/careers/browse-jobs"
+     },
+     {
+      "label": "Construction jobs",
+      "slug": "construction-jobs",
+      "draft": "/jobs/careers/construction-jobs"
+     },
+     {
+      "label": "IT jobs",
+      "slug": "it-jobs",
+      "draft": "/jobs/careers/it-jobs"
+     },
+     {
+      "label": "Healthcare jobs",
+      "slug": "healthcare-jobs",
+      "draft": "/jobs/careers/healthcare-jobs"
+     },
+     {
+      "label": "Hospitality jobs",
+      "slug": "hospitality-jobs",
+      "draft": "/jobs/careers/hospitality-jobs"
+     },
+     {
+      "label": "Post a job",
+      "slug": "post-a-job",
+      "draft": "/jobs/careers/post-a-job"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "label": "Community",
+  "slug": "community",
+  "groups": [
+   {
+    "label": "Discussions",
+    "slug": "discussions",
+    "items": [
+     {
+      "label": "Ask a question",
+      "slug": "ask-a-question",
+      "draft": "/community/discussions/ask-a-question"
+     },
+     {
+      "label": "Forums",
+      "slug": "forums",
+      "draft": "/community/discussions/forums"
+     },
+     {
+      "label": "Construction journeys",
+      "slug": "construction-journeys",
+      "draft": "/community/discussions/construction-journeys"
+     },
+     {
+      "label": "Share a project",
+      "slug": "share-a-project",
+      "draft": "/community/discussions/share-a-project"
+     },
+     {
+      "label": "Expert answers",
+      "slug": "expert-answers",
+      "draft": "/community/discussions/expert-answers"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "label": "Resources",
+  "slug": "resources",
+  "groups": [
+   {
+    "label": "Learn & download",
+    "slug": "learn-and-download",
+    "items": [
+     {
+      "label": "Construction guides",
+      "slug": "construction-guides",
+      "draft": "/resources/learn-and-download/construction-guides"
+     },
+     {
+      "label": "Property guides",
+      "slug": "property-guides",
+      "draft": "/resources/learn-and-download/property-guides"
+     },
+     {
+      "label": "Solar guides",
+      "slug": "solar-guides",
+      "draft": "/resources/learn-and-download/solar-guides"
+     },
+     {
+      "label": "Legal approvals",
+      "slug": "legal-approvals",
+      "draft": "/resources/learn-and-download/legal-approvals"
+     },
+     {
+      "label": "Net metering",
+      "slug": "net-metering",
+      "draft": "/resources/learn-and-download/net-metering"
+     },
+     {
+      "label": "Product comparisons",
+      "slug": "product-comparisons",
+      "draft": "/resources/learn-and-download/product-comparisons"
+     },
+     {
+      "label": "Free plans",
+      "slug": "free-plans",
+      "draft": "/resources/learn-and-download/free-plans"
+     },
+     {
+      "label": "BOQ templates",
+      "slug": "boq-templates",
+      "draft": "/resources/learn-and-download/boq-templates"
+     },
+     {
+      "label": "Help centre",
+      "slug": "help-centre",
+      "draft": "/resources/learn-and-download/help-centre"
+     }
+    ]
+   }
+  ]
+ }
+]
